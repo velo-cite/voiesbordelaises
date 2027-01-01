@@ -79,9 +79,11 @@
       <div class="mt-6 prose prose-lg text-gray-500 mx-auto">
         <h2>Hébergement</h2>
         <p>
-          Ce site web est hébergé par
-          <a href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer">Netlify</a>
+          Ce site web est hébergé à Roubaix par la société
+          <a href="https://www.ovhcloud.com/fr/" target="_blank" rel="noopener noreferrer">OVH</a>, sur un cluster géré
+          par l'association {{ getAssoName() }}.
         </p>
+        <p>OVH SAS<br />2 rue Kellermann – 59100 Roubaix – France</p>
         <h2>Protection des données à caractère personnel</h2>
         <p>Le présent site web respecte les règles suivantes :</p>
         <ul>
@@ -94,9 +96,17 @@
         <p>
           Toute réutilisation brute des cartographies interactives du site, des chiffres du tableau de bord et des
           détails écrits des tronçons de chaque ligne doivent faire systématiquement mention du nom de la plateforme «
-          Cyclopolis » (avec lien vers <a href="https://cyclopolis.fr" target="_blank">https://cyclopolis.fr</a>) et du
-          nom de l’association contributrice « {{ getAssoName() }} » (avec lien vers
+          Observatoire du ReVE » (avec lien vers
+          <a href="https://reve.velo-cite.org" target="_blank">https://reve.velo-cite.org</a>) et du nom de
+          l’association contributrice « {{ getAssoName() }} » (avec lien vers
           <a :href="`${getAssoLink()}`" target="_blank">{{ getAssoLink() }}</a
+          >).
+        </p>
+        <p>
+          Ce site est une adaptation de la plateforme « Cyclopolis » (<a href="https://cyclopolis.fr" target="_blank"
+            >https://cyclopolis.fr</a
+          >), créée par l'association lyonnaise « La Ville à Vélo » (<a href="https://lavilleavelo.org" target="_blank"
+            >https://lavilleavelo.org</a
           >).
         </p>
 
@@ -106,9 +116,9 @@
           site et toute information, textes, noms, images, photos, logos, liens, etc. sont fournis « en l’état » et sans
           garantie expresse ou implicite. En particulier, nous ne garantissons pas l'exactitude ou l'état complet des
           informations présentées sur ce site web ni ne garantissons que l'accès à ce site web sera ininterrompue et
-          sans erreur. En aucun cas CYCLOPOLIS ne pourra être tenu responsable pour tout dommage ou perte résultant de
-          l'utilisation de toute information contenue sur le site web, y compris, sans limitation, les dommages
-          indirects ou tout autre dommage suite ou en rapport avec l'utilisation du site web.
+          sans erreur. En aucun cas l'association {{ getAssoName() }} ne pourra être tenue responsable pour tout dommage
+          ou perte résultant de l'utilisation de toute information contenue sur le site web, y compris, sans limitation,
+          les dommages indirects ou tout autre dommage suite ou en rapport avec l'utilisation du site web.
         </p>
       </div>
     </div>
