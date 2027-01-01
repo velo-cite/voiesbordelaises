@@ -202,7 +202,8 @@ L'avenue dispose surtout de bandes cyclables.
 
 #### Avenue Salvador Allende et avenue Hubert Dubedout
 Une piste cyclable existe sur une partie de l'avenue Salvador Allende.  
-Le tracé définitif du ReVE entre Floirac et Cenon n'est pas encore arrêté.
+Ce secteur est concerné par le renouvellement urbain du quartier Dravemont et par le projet de bus express M.  
+Le tracé du ReVE n'y est pas encore arrêté. Vélo-Cité regrette que le projet ne garantisse pas, à ce stade, une continuité cyclable à la hauteur du ReVE.
 
 ### Cenon
 #### Avenue René Cassagne
