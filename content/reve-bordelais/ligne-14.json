@@ -624,6 +624,26 @@
                     [
                         -0.510945,
                         44.84409
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue du Président François Mitterrand",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-du-président-françois-mitterrand",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.510945,
+                        44.84409
                     ],
                     [
                         -0.510617,
@@ -653,6 +673,26 @@
                         -0.517221,
                         44.84678
                     ],
+                    [
+                        -0.519083,
+                        44.847476
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue Salvador Allende et avenue Hubert Dubedout",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-salvador-allende-et-avenue-hubert-dubedout",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
                     [
                         -0.519083,
                         44.847476
@@ -701,10 +741,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Périphérique Est",
+                "name": "Avenue René Cassagne",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#avenue-rené-cassagne",
                 "quality": "satisfactory"
             }
         },

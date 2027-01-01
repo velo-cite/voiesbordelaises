@@ -175,6 +175,17 @@ credit: Vélo-Cité
 La voie verte qui longe la Garonne, entre le pont François Mitterrand et la rue Jules Guesde, est terminée.  
 Une partie a été refaite et améliorée au printemps 2026, après la consolidation de la digue.
 
+#### Avenue du Président François Mitterrand
+L'avenue dispose surtout de bandes cyclables.
+
+#### Avenue Salvador Allende et avenue Hubert Dubedout
+Une piste cyclable existe sur une partie de l'avenue Salvador Allende.  
+Le tracé définitif du ReVE entre Floirac et Cenon n'est pas encore arrêté.
+
+### Cenon
+#### Avenue René Cassagne
+L'avenue dispose de bandes cyclables sur presque toute sa longueur.
+
 ### Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »
 Ce tronçon de 1km environ, sur la rue Louis Blériot, est terminé depuis décembre 2025.
 Tronçon en commun avec la :line-link{line=4}.
