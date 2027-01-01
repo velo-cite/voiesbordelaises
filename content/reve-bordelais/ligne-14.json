@@ -275,7 +275,7 @@
             "properties": {
                 "line": 14,
                 "name": "Passerelle pont François Mitterrand",
-                "status": "under-study",
+                "status": "wip",
                 "type": "voie-verte",
                 "link": "/reve-14#pont-françois-mitterrand",
                 "quality": "satisfactory"

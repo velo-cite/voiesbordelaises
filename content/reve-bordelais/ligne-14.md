@@ -107,7 +107,10 @@ Particularités du tronçon
 
 ### Bègles 
 #### Pont François Mitterrand
-Fermée en 2018, la passerelle cycliste fait actuellement l’objet d’une étude par Bordeaux Métropole pour une réouverture prévue en 2026. Une concertation publique a été organisée en juin et juillet 2022.
+::banner{type="wip"}
+Les travaux sont en cours.
+::
+La piste cyclable du pont a été fermée en 2018. Une passerelle est en construction pour rétablir la traversée : les travaux ont été inaugurés le 19 décembre 2025. Une concertation publique a été organisée en juin et juillet 2022.
 Le projet proposé par le groupement de conception/réalisation MOGA architectes, SETEC et Eiffage a été retenu (décembre 2024).
 - **Dimensions** : Longueur de 642 mètres et largeur d’environ 3 mètres.
 - **Accessibilité** : Ouverte aux piétons, aux cyclistes et adaptée aux personnes à mobilité réduite (PMR).
