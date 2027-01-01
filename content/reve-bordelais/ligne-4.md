@@ -22,7 +22,7 @@ credit: Service Modes Actifs - Bordeaux Métropole
 ---
 ::
 
-Ce tronçon historiquement très dangereux a été terminé en novembre 2025.
+Ce tronçon historiquement très dangereux a été terminé en novembre 2025 et inauguré le 15 janvier 2026.
 Retrouvez la concertation du [quai Français](https://participation.bordeaux-metropole.fr/processes/projet-5819).
 
 ### Lormont
@@ -39,17 +39,19 @@ Début des travaux prévus pour 2028.
 #### Quai Brazza - Boulevard André Ricard
 Une concertation a eu lieu pour un chantier entre le [Quai de Brazza et le Boulevard André Ricard Nord (Bordeaux, Cenon et Lormont)](https://participation.bordeaux-metropole.fr/processes/projet-6079)
 
+#### Chemin de Lissandre
+Le ReVE y est à l'étude.  
+Une piste existe déjà, on ne sait pas encore si elle sera revue.
+
 ### Bordeaux
 
 #### Parkway
 Une concertation concernant le [parc des Angéliques et le quai de Brazza](https://participation.bordeaux-metropole.fr/processes/projet-5045)
 jusqu'au giratoire de la souricière a eu lieu jusqu'en 2022.
-L'obectif est d'aménager le parc depuis le quai des Queyries en y intégrant le ReVE.
-Cette piste bidirectionnelle permettra de desservir Brazza.  
-Le parkway et la traversée sous le pont SNCF devraient être réalisés en 2027.
-::banner{type="wip"}
-Des travaux préparatoires sont en cours depuis le parc des Angéliques jusqu'au pont Chaban Delmas.
-::
+L'objectif était d'aménager le parc depuis le quai des Queyries en y intégrant le ReVE, avec une piste bidirectionnelle pour desservir Brazza.
+
+Le projet de parkway porté par l'ancienne municipalité, y compris le tronçon commun avec la ligne 13 jusqu'au pont Chaban-Delmas, a été [suspendu](https://www.sudouest.fr/gironde/bordeaux/bordeaux-le-parkway-de-la-rive-droite-toujours-sur-pause-il-y-a-moyen-de-faire-quelque-chose-d-aussi-ambitieux-mais-moins-cher-30316845.php).
+Une réflexion est en cours à la mairie de Bordeaux sur la suite à lui donner.
 
 #### Quai des Queyries
 La contre-allée, historiquement une zone de stationnement, a été libérée du stationnement automobile au profit des cyclistes.
@@ -59,10 +61,12 @@ La piste cyclable a été inaugurée le 15 juin 2024, lors de la grande converge
 
 #### Place Stalingrad
 ::banner{type="wip"}
-Les travaux de la place ont commencé.
+Les travaux sont en cours côté quai des Queyries.
 ::
+La piste côté quai Deschamps est ouverte depuis le 22 juin 2026.
+
 Une concertation a eu lieu pour la [place Stalingrad](https://participation.bordeaux-metropole.fr/processes/projet-6509).  
-Des pistes unidirectionnelles de 2.5m vont être créées pour rejoindre l'avenue Thiers.  
+Le projet prévoyait des pistes unidirectionnelles de 2.5m pour rejoindre l'avenue Thiers.  
 Une piste bidirectionnelle connectera le quai des Queyries au quai Deschamps.
 ::content-image
 ---
@@ -75,8 +79,15 @@ caption: capture d'écran du dossier de concertation (structure végétale)
 Dans le cadre de l'OIM Euratlantique, le quai Deschamps a été traité afin d'intégrer une piste bidirectionnelle du ReVE.
 
 #### Le pont Simone Veil
+::content-image
+---
+imageUrl: /reve/4/reve-4-pont-simone-veil.jpg
+caption: ReVE 4 - la piste bidirectionnelle du pont Simone Veil, à droite des couloirs de bus (juillet 2024)
+credit: Vélo-Cité
+---
+::
 Le pont Simone Veil est livré. Il intègre une piste bidirectionnelle sur sa partie nord.
-Celle-ci n'est séparée de la voie de bus que par de la peinture.
+Celle-ci n'est séparée de la voie de bus que par de la peinture, devenue rugueuse en mai 2025.
 
 ### Bègles
 
@@ -110,10 +121,8 @@ Longueur de 350 mètres environ sur la rue Louis Blériot, du giratoire du Clos 
 
 Particularité du tronçon : il longe les centres de traitement des déchets et traitement des eaux usées du Clos de Hilde.
 
-#### Rue Gustave Eiffel
-Débutant au niveau de la rue Louis Blériot et contournant le centre commercial jusqu’à l’entrée de la zone commerciale de Villenave d’Ornon (enseigne Boulanger), 
-la rue Gustave Eiffel est en travaux.
-Une piste cyclable bidirectionnelle est en création à l’arrière du centre commercial «&nbsp;Rives d’Arcin », puis une voie verte de 4 à 6 mètres de large.
+#### Rue Louis Blériot (centre commercial)
+Une piste cyclable bidirectionnelle a été créée à l’arrière du centre commercial «&nbsp;Rives d’Arcin », jusqu'à la rue Lino Ventura.
 
 Particularité de ce tronçon : il longe le centre et la galerie commerciale « Rives d’Arcin » avec restaurant, chemin paysagé en bord de Garonne, aire de jeux enfants, port de plaisance.
 
@@ -130,20 +139,38 @@ Particularité de ce tronçon : il est la continuité du centre commercial Carre
 Point de vigilance : la piste cyclable croisera 11 sorties de voitures sur ce tronçon, potentiellement zones de conflits.
 
 #### Avenue Simone Veil
-::banner{type="wip"}
-Les travaux sont en cours.
+::content-image
+---
+imageUrl: /reve/4/reve-4-avenue-simone-veil.jpg
+caption: ReVE 4 - la piste de l'avenue Simone Veil, au centre de la chaussée (été 2026)
+credit: Vélo-Cité
+---
 ::
-L'avenue Simone Veil est en cours d'aménagement dans le cadre du nouveau quartier de Villenave d'Ornon.
-Le ReVE devrait emprunter cet axe pour contourner l'avenue du 7ᵉ art, actuellement en travaux pour plusieurs années.
+L'avenue Simone Veil a été aménagée dans le cadre du nouveau quartier de Villenave d'Ornon.
+Le ReVE emprunte cet axe, bien indiqué, pour contourner l'avenue du 7ᵉ art, actuellement en travaux pour plusieurs années.
 
-#### Avenue Mirieux de Labarre
-La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieux de Labarre.  
+#### Avenue Mirieu de Labarre
+::content-image
+---
+imageUrl: /reve/4/reve-4-avenue-mirieu-de-labarre.jpg
+caption: ReVE 4 - la piste bidirectionnelle de l'avenue Mirieu de Labarre (été 2026)
+credit: Vélo-Cité
+---
+::
+La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieu de Labarre.  
 Elle a une largeur variable de 2,5 mètres à 3 mètres.
-Si le tronçon commence au giratoire au sud de Lidl, il est possible que le ReVE tourne par l'avenue Simone Veil pour éviter les travaux de l'avenue du 7ᵉ art et les dangereux giratoires.
+Le ReVE rejoint cette avenue par l'avenue Simone Veil, pour éviter les travaux de l'avenue du 7ᵉ art et les dangereux giratoires.
 
 Particularité de ce tronçon : à partir du giratoire de l’entrée du Golf, on peut bifurquer vers le bourg ou le centre de Villenave (quartier pont de la Maye et mairie).
 
-#### Avenue Mirieux de Labarre (Fin du ReVE n°4)
+#### Avenue Mirieu de Labarre (Fin du ReVE n°4)
+::content-image
+---
+imageUrl: /reve/4/reve-4-fin-de-ligne-courrejean.jpg
+caption: ReVE 4 - la voie verte et le totem de la ligne, vers Courréjean (été 2026)
+credit: Vélo-Cité
+---
+::
 Les aménagements cyclables du ReVE de l'avenue Mirieu de Labarre, commencent au giratoire en entrée du golf et se terminent au niveau de
 la place de Courréjean (extrémité sud de cette :line-link{line=4}).
 La voie verte actuelle de 3 mètres de large a été conservée avec son statut (une en voie verte partagée entre piéton·nes et cyclistes). 
@@ -157,3 +184,4 @@ Une station atelier ALTEO fix'air sera installée sur la place de Courréjean.
 - 23 juin 2023 : Ouverture de la concertation pour un projet entre le [Quai de Brazza et le Boulevard André Ricard Nord](https://participation.bordeaux-metropole.fr/processes/projet-6079)
 - 10 janvier 2024 : Ouverture de la concertation pour la [place Stalingrad](https://participation.bordeaux-metropole.fr/processes/projet-6509)
 - 16 octobre 2024 : Lancement des travaux sur le quai Français entre le giratoire Côte de la Garonne et le giratoire Puy Pla
+- 15 janvier 2026 : Inauguration du quai Français à Bassens

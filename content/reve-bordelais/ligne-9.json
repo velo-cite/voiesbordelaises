@@ -51,7 +51,8 @@
             "properties": {
                 "line": 9,
                 "name": "Pessac Toctoucau",
-                "status": "planned",
+                "status": "done",
+                "doneAt": "01/12/2026",
                 "type": "voie-verte",
                 "link": "/reve-9#pessac-toctoucau",
                 "quality": "satisfactory"
@@ -95,7 +96,8 @@
             "properties": {
                 "line": 9,
                 "name": "Pessac Petit Gazinet",
-                "status": "wip",
+                "status": "done",
+                "doneAt": "01/12/2026",
                 "type": "voie-verte",
                 "link": "/reve-9#pessac-petit-gazinet",
                 "quality": "satisfactory"
@@ -409,7 +411,8 @@
             "properties": {
                 "line": 9,
                 "name": "Pessac Chemin Latéral et rue du transformateur",
-                "status": "planned",
+                "status": "done",
+                "doneAt": "01/12/2026",
                 "type": "voie-verte",
                 "link": "/reve-9#chemin-latéral-et-rue-du-transformateur",
                 "quality": "satisfactory"
@@ -433,7 +436,8 @@
             "properties": {
                 "line": 9,
                 "name": "Pessac Rue Paul-Emile Victor",
-                "status": "under-study",
+                "status": "done",
+                "doneAt": "01/12/2026",
                 "type": "bidirectionnelle",
                 "link": "/reve-9#rue-paul-emile-victor",
                 "quality": "satisfactory"

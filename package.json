@@ -1,29 +1,50 @@
 {
+  "name": "cyclopolis",
   "private": true,
   "scripts": {
-    "build": "nuxt build",
+    "build": "nuxt generate",
     "dev": "nuxt dev",
+    "postinstall": "nuxt prepare",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare",
-    "test": "vitest"
+    "test": "vitest",
+    "test:e2e": "nuxt generate && vitest --config vitest.config.e2e.ts",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check",
+    "lint": "oxfmt --check && eslint .",
+    "lint:fix": "oxfmt --write . && eslint . --fix"
   },
   "devDependencies": {
     "@headlessui/vue": "^1.7.23",
-    "@nuxt/content": "^2.13.4",
-    "@nuxt/icon": "^1.10.3",
-    "@nuxtjs/eslint-config-typescript": "^12.1.0",
-    "@nuxtjs/tailwindcss": "^6.13.1",
-    "@tailwindcss/typography": "^0.5.16",
-    "dayjs": "^1.11.13",
-    "eslint": "^8.57.1",
-    "nuxt": "^3.15.4",
-    "prettier": "^3.4.2",
-    "sitemap": "^7.1.1",
-    "vitest": "^2.1.8"
+    "@nuxt/content": "^3.16.1",
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/icon": "^2.5.1",
+    "@nuxt/test-utils": "^4.3.3",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "@tailwindcss/typography": "^0.5.20",
+    "@vue/test-utils": "^2.5.1",
+    "dayjs": "^1.11.23",
+    "eslint": "^10.11.0",
+    "eslint-config-prettier": "^10.1.8",
+    "happy-dom": "^20.14.5",
+    "nuxt": "^4.5.2",
+    "nuxt-umami": "^3.2.1",
+    "oxfmt": "^0.71.0",
+    "playwright-core": "^1.63.0",
+    "sitemap": "^9.0.1",
+    "typescript": "^6.0.3",
+    "vitest": "^5.0.2"
   },
   "dependencies": {
-    "highcharts-vue": "^2.0.1",
-    "maplibre-gl": "^4.7.1"
-  }
+    "@dwayneparton/geojson-to-gpx": "^0.2.0",
+    "@maplibre/maplibre-gl-geocoder": "^1.9.4",
+    "@panoramax/web-viewer": "^4.4.0",
+    "@vueuse/core": "^15.0.0",
+    "better-sqlite3": "^13.0.3",
+    "highcharts": "^13.1.1",
+    "highcharts-vue": "^2.0.2",
+    "maplibre-gl": "^6.12.0",
+    "zod": "^4.3.6"
+  },
+  "packageManager": "pnpm@12.8.1+sha512.f64ba907507f5ceafe06c8d38e6052d0179444580ec1279ddd5bfc11cb48aa8a2644b66598e07e761da84872a9fc57d5f902b87fa49d024198d558612aabbe45"
 }

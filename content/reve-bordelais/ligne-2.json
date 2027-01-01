@@ -278,10 +278,11 @@
             "properties": {
                 "line": 2,
                 "name": "Allée Charles Darwin",
-                "status": "wip",
+                "status": "done",
                 "type": "voie-verte",
-                "link": "/reve-2#parc-de-bourgailh",
-                "quality": "satisfactory"
+                "link": "/reve-2#allée-charles-darwin",
+                "quality": "satisfactory",
+                "doneAt": "01/02/2026"
             }
         },
         {
@@ -314,10 +315,11 @@
             "properties": {
                 "line": 2,
                 "name": "Giratoire de Cantinolle",
-                "status": "wip",
+                "status": "done",
                 "type": "voie-verte",
                 "link": "/reve-2#cantinolle",
-                "quality": "satisfactory"
+                "quality": "satisfactory",
+                "doneAt": "01/03/2026"
             }
         },
         {
@@ -490,7 +492,7 @@
                 "name": "Commun ligne 8 et 2",
                 "status": "done",
                 "type": "bilaterale",
-                "link": "/reve-2#les-tronçons-du-nord-au-sud",
+                "link": "/reve-2#haut-lévèque",
                 "quality": "satisfactory",
                 "id": "reve-2-8-commun-done",
                 "doneAt": "01/01/2020"
@@ -514,9 +516,9 @@
             "properties": {
                 "line": 2,
                 "name": "Commun ligne 2 et 8",
-                "status": "planned",
+                "status": "under-study",
                 "type": "bilaterale",
-                "link": "/reve-2#les-tronçons-du-nord-au-sud",
+                "link": "/reve-2#avenue-gustave-eiffel",
                 "quality": "satisfactory",
                 "id": "reve-2-8-commun"
             }
@@ -691,6 +693,27 @@
                     [
                         -0.663235,
                         44.7995
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 2,
+                "name": "Avenue de Beutre (Alouette - Locarno)",
+                "status": "done",
+                "type": "bidirectionnelle",
+                "link": "/reve-2#avenue-de-beutre",
+                "quality": "satisfactory",
+                "doneAt": "01/01/2026"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.663235,
+                        44.7995
                     ],
                     [
                         -0.663182,
@@ -840,7 +863,7 @@
                 "name": "Le Taillan Médoc",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-2#les-tronçons-du-nord-au-sud",
+                "link": "/reve-2#avenue-de-soulac-nord",
                 "quality": "satisfactory"
             }
         },

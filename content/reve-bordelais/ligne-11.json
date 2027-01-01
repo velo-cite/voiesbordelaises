@@ -121,8 +121,58 @@
                         44.832515
                     ],
                     [
+                        -0.657223,
+                        44.832545
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 11,
+                "name": "Avenue Kennedy",
+                "status": "done",
+                "type": "bidirectionnelle",
+                "link": "/reve-11#avenue-kennedy",
+                "quality": "satisfactory",
+                "doneAt": "29/04/2023"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.657223,
+                        44.832545
+                    ],
+                    [
                         -0.649835,
                         44.833398
+                    ],
+                    [
+                        -0.649589,
+                        44.833341
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 11,
+                "name": "Avenue du Docteur Schweitzer",
+                "status": "done",
+                "type": "velorue",
+                "link": "/reve-11#avenue-du-docteur-schweitzer",
+                "quality": "satisfactory",
+                "doneAt": "01/03/2026"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.649589,
+                        44.833341
                     ],
                     [
                         -0.646573,
@@ -135,6 +185,31 @@
                     [
                         -0.640801,
                         44.832736
+                    ],
+                    [
+                        -0.64038,
+                        44.832805
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 11,
+                "name": "Quatre Chemins",
+                "status": "done",
+                "type": "bilaterale",
+                "link": "/reve-11#quatre-chemins",
+                "quality": "satisfactory",
+                "doneAt": "01/06/2025"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.64038,
+                        44.832805
                     ],
                     [
                         -0.639557,
@@ -183,13 +258,17 @@
                     [
                         -0.616457,
                         44.838199
+                    ],
+                    [
+                        -0.616457,
+                        44.838199
                     ]
                 ]
             },
             "properties": {
                 "line": 11,
                 "name": "Avenue de la Marne",
-                "status": "planned",
+                "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-11#avenue-de-la-marne",
                 "quality": "satisfactory"
@@ -214,7 +293,7 @@
                 "line": 11,
                 "link": "/reve-11#place-mondésir",
                 "quality": "satisfactory",
-                "status": "planned",
+                "status": "under-study",
                 "name": "Place Mondésir",
                 "type": "bilaterale"
             }
@@ -335,7 +414,7 @@
                 "name": "Rue Bonnac et Av d'Arès",
                 "status": "under-study",
                 "type": "bilaterale",
-                "link": "/reve-11#rue-george-bonnac-et-avenue-darès",
+                "link": "/reve-11#rue-georges-bonnac-et-avenue-darès",
                 "quality": "satisfactory"
             }
         },

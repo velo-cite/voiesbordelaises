@@ -10,18 +10,21 @@ distance: 20700
 ## Les tronçons
 
 ### Rue Judaïque et avenue de la république
-La rue Judaïque étant trop étroite pour faire passer le ReVE dans les 2 sens, la métropole a décidé de séparer les sens entrant et sortant.
-Le sens entrant sera décalé sur la rue George Bonnac.
-La concertation est en cours.
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
+Le ReVE sera séparé par sens : les cyclistes sortant de Bordeaux passeront par la rue Judaïque et l'avenue de la République, ceux entrant dans Bordeaux par l'avenue d'Arès et la rue Georges Bonnac.  
+La concertation s'est terminée le 12 novembre 2024. D'après son bilan, les vélos resteront dans le couloir de bus entre la place Dutertre et les boulevards, et l'avenue de la République restera en l'état.
 
-### Rue George Bonnac et avenue d'Arès
-Concertation en cours pour les rues Georges Bonnac, Judaïque et les avenues de la République et d'Arès
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
+[Concertation (terminée) et bilan](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
+
+### Rue Georges Bonnac et avenue d'Arès
+La concertation s'est terminée le 12 novembre 2024.  
+Avenue d'Arès, le projet prévoit une piste cyclable séparée, sauf sur deux sections où les vélos partageront le couloir de bus. Rue Georges Bonnac, les études se poursuivent pour définir l'aménagement.
+
+[Concertation (terminée) et bilan](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
 
 ### Place Mondésir
 
-Concertation en cours pour la place Mondésir. L'objectif est de transformer ce lieu hostile en un espace à vivre.
+La place doit devenir un espace à vivre, avec un parc de 6 000 m² et 420 m de pistes cyclables.  
+La concertation s'est terminée en mai 2025. Les travaux sur les réseaux étaient annoncés à partir du second semestre 2026, ceux de voirie en 2028, pour une livraison en 2030.
 
 ::content-image
 ---
@@ -30,10 +33,19 @@ caption: Reve 11 - Place Mondésir (image extraite de la concertation).
 ---
 ::
 
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6602)
+[Présentation du projet](https://www.bordeaux.fr/reamenagement-de-la-place-mondesir)
 
 ### Avenue de la Marne
-Études en cours.
+Le ReVE y est à l'étude. L'avenue dispose surtout de bandes cyclables.
+
+### Quatre Chemins
+Ce secteur de l'avenue de la Marne a été réaménagé en 2025. Une piste cyclable est disponible dans un sens, une alternance de pistes et de couloir de bus partagé dans l'autre.
+
+### Avenue du Docteur Schweitzer
+L'avenue a été transformée en vélorue en 2026.
+
+### Avenue Kennedy
+Une piste cyclable prolonge l'aménagement réalisé depuis l'aéroport.
 
 ### Aéroport
 
@@ -56,13 +68,14 @@ Ce tronçon, commun avec la :line-link{line=2}, est étudié dans le cadre du Bo
 
 ### Martignas
 
-Concertation en cours pour les avenues du colonel Bourgoin et du 18 juin 1940 sur les communes de Martignas-sur-Jalle et Mérignac
+Une voie verte est prévue sur les avenues du colonel Bourgoin, du 18 juin 1940, de la République et Jean Moulin.  
+La concertation est terminée. Les travaux sont annoncés à partir de 2027.
 
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6692)
+[Lien de la concertation (terminée)](https://participation.bordeaux-metropole.fr/processes/projet-6692)
 
 ## Fil d'actu
 - 16 mars 2023 : Ouverture de la concertation pour l'avenue Marcel Dassault.
 - 29 avril 2023 : Inauguration de la section du ReVE au niveau de l'aéroport.
 - 12 mars 2024 : Ouverture de la concertation pour la place Mondésir
 - 20 mars 2024 : Ouverture de la concertation pour les avenues du colonel Bourgoin et du 18 juin 1940 sur les communes de Martignas-sur-Jalle et Mérignac
-- 20 mars 2024 : Ouverture de la concertation pour les rues George Bonnac, Judaïque et les avenues de la République et d'Arès
+- 20 mars 2024 : Ouverture de la concertation pour les rues Georges Bonnac, Judaïque et les avenues de la République et d'Arès

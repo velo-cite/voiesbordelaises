@@ -73,7 +73,7 @@
                 "name": "Le Poteau d'Yvrac",
                 "status": "planned",
                 "type": "voie-verte",
-                "link": "/reve-5#artigues-près-bordeaux",
+                "link": "/reve-5#le-poteau-dyvrac",
                 "quality": "satisfactory"
             }
         },
@@ -109,7 +109,7 @@
                 "name": "Avenue du Périgord",
                 "status": "done",
                 "type": "voie-verte",
-                "link": "/reve-5#artigues-près-bordeaux",
+                "link": "/reve-5#avenue-du-périgord",
                 "quality": "satisfactory",
                 "doneAt": "01/01/2022"
             }
@@ -158,6 +158,26 @@
                     [
                         -0.498698,
                         44.867139
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 5,
+                "name": "Artigues-Près-Bordeaux",
+                "status": "under-study",
+                "type": "voie-verte",
+                "link": "/reve-5#avenue-de-la-prairie",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.498698,
+                        44.867139
                     ],
                     [
                         -0.498784,
@@ -175,11 +195,12 @@
             },
             "properties": {
                 "line": 5,
-                "name": "Artigues-Près-Bordeaux",
-                "status": "under-study",
+                "name": "Voie verte de l'échangeur 26",
+                "status": "done",
                 "type": "voie-verte",
-                "link": "/reve-5#artigues-près-bordeaux",
-                "quality": "satisfactory"
+                "link": "/reve-5#échangeur-26",
+                "quality": "satisfactory",
+                "doneAt": "23/01/2026"
             }
         },
         {
@@ -366,7 +387,8 @@
             "properties": {
                 "line": 5,
                 "name": "Nouvelle voie verte derrière la Polyclinique",
-                "status": "wip",
+                "status": "done",
+                "doneAt": "01/03/2026",
                 "type": "voie-verte",
                 "link": "/reve-5#polyclinique-bordeaux-rive-droite",
                 "quality": "satisfactory"
@@ -446,7 +468,8 @@
             "properties": {
                 "line": 5,
                 "name": "Cote des 4 pavillons",
-                "status": "under-study",
+                "status": "done",
+                "doneAt": "01/01/2003",
                 "type": "bidirectionnelle",
                 "link": "/reve-5#cote-4-pavillons",
                 "quality": "satisfactory"

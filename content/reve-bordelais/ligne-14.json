@@ -41,7 +41,7 @@
                 "name": "Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#tronçon-entre-le-rond-point-du-clos-de-hilde-et-le-giratoire-louis-delgrès",
                 "quality": "satisfactory",
                 "doneAt": "01/12/2025",
                 "id": "reve-4-14-commun"
@@ -211,7 +211,7 @@
                 "name": "Pont d'Aquitaine",
                 "status": "done",
                 "type": "bilaterale",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-12#pont-daquitaine",
                 "quality": "satisfactory",
                 "id": "reve-12-14-commun",
                 "doneAt": "06/05/1967"
@@ -251,7 +251,7 @@
             "properties": {
                 "line": 14,
                 "name": "Connexion au pont Mitterrand (rive gauche)",
-                "status": "under-study",
+                "status": "wip",
                 "type": "voie-verte",
                 "link": "/reve-14#connexion-au-pont-mitterrand-rive-gauche",
                 "quality": "satisfactory"
@@ -275,7 +275,7 @@
             "properties": {
                 "line": 14,
                 "name": "Passerelle pont François Mitterrand",
-                "status": "under-study",
+                "status": "wip",
                 "type": "voie-verte",
                 "link": "/reve-14#pont-françois-mitterrand",
                 "quality": "satisfactory"
@@ -361,6 +361,26 @@
                     [
                         -0.545252,
                         44.799192
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "De la rue Albert Thomas à la rue Durcy",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#de-la-rue-albert-thomas-à-la-rue-durcy",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.545252,
+                        44.799192
                     ],
                     [
                         -0.545359,
@@ -422,10 +442,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Bègles",
+                "name": "De la rue Durcy au giratoire du Clos de Hilde",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#de-la-rue-durcy-au-giratoire-du-clos-de-hilde",
                 "quality": "satisfactory"
             }
         },
@@ -499,16 +519,83 @@
                         44.822616
                     ],
                     [
-                        -0.536259,
-                        44.825599
+                        -0.536147,
+                        44.825526
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Quai de la Souys",
+                "status": "done",
+                "type": "voie-verte",
+                "link": "/reve-14#quai-de-la-souys",
+                "quality": "satisfactory",
+                "doneAt": "01/03/2026"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.528348,
+                        44.829486
                     ],
                     [
-                        -0.530434,
-                        44.828231
+                        -0.529388,
+                        44.828707
                     ],
                     [
-                        -0.527998,
-                        44.829738
+                        -0.536147,
+                        44.825526
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue Jules Guesde",
+                "id": "reve-13-14-guesde-commun",
+                "status": "planned",
+                "type": "bidirectionnelle",
+                "link": "/reve-13#rue-jules-guesde",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.528029,
+                        44.829693
+                    ],
+                    [
+                        -0.528348,
+                        44.829486
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue Jules Guesde nord",
+                "id": "reve-13-14-guesde-nord-commun",
+                "status": "planned",
+                "type": "bidirectionnelle",
+                "link": "/reve-13#rue-jules-guesde",
+                "quality": "unsatisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.528029,
+                        44.829693
                     ],
                     [
                         -0.526249,
@@ -557,6 +644,26 @@
                     [
                         -0.510945,
                         44.84409
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue du Président François Mitterrand",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-du-président-françois-mitterrand",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.510945,
+                        44.84409
                     ],
                     [
                         -0.510617,
@@ -586,6 +693,26 @@
                         -0.517221,
                         44.84678
                     ],
+                    [
+                        -0.519083,
+                        44.847476
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue Salvador Allende et avenue Hubert Dubedout",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-salvador-allende-et-avenue-hubert-dubedout",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
                     [
                         -0.519083,
                         44.847476
@@ -634,10 +761,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Périphérique Est",
+                "name": "Avenue René Cassagne",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#avenue-rené-cassagne",
                 "quality": "satisfactory"
             }
         },
@@ -661,7 +788,7 @@
                 "name": "Pont de Mirepont",
                 "status": "wip",
                 "type": "bilaterale",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#pont-de-mirepont",
                 "quality": "satisfactory",
                 "id": "commun-pont-de-mirepont-12-14"
             }
@@ -710,6 +837,26 @@
                     [
                         -0.511814,
                         44.879855
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue de Paris",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-de-paris",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.511814,
+                        44.879855
                     ],
                     [
                         -0.513407,
@@ -735,10 +882,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Lormont",
+                "name": "Rue Pierre Mendès France et avenue de la Résistance",
                 "status": "under-study",
                 "type": "inconnu",
-                "link": "/reve-14#lormont",
+                "link": "/reve-14#rue-pierre-mendès-france-et-avenue-de-la-résistance",
                 "quality": "satisfactory"
             }
         },
@@ -1021,6 +1168,26 @@
                     [
                         -0.591953,
                         44.793771
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue de Compostelle et avenue de la Marne",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#rue-de-compostelle-et-avenue-de-la-marne",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.591953,
+                        44.793771
                     ],
                     [
                         -0.589489,
@@ -1045,6 +1212,26 @@
                     [
                         -0.584273,
                         44.793244
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue Paul Verlaine",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#rue-paul-verlaine",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.584273,
+                        44.793244
                     ],
                     [
                         -0.581691,
@@ -1062,10 +1249,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Talence",
+                "name": "Rue Racine, rue de Montherlant et rue de Pacaris",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#rue-racine-rue-de-montherlant-et-rue-de-pacaris",
                 "quality": "satisfactory"
             }
         },
@@ -1428,6 +1615,26 @@
                     [
                         -0.622278,
                         44.876681
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "De la rue Jean Claudeville à la rue Pascal Triat",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#de-la-rue-jean-claudeville-à-la-rue-pascal-triat",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.622278,
+                        44.876681
                     ],
                     [
                         -0.62489,
@@ -1504,6 +1711,26 @@
                     [
                         -0.642443,
                         44.861033
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue de l'Hippodrome",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-de-lhippodrome",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.642443,
+                        44.861033
                     ],
                     [
                         -0.643178,
@@ -1533,6 +1760,26 @@
                         -0.644889,
                         44.851465
                     ],
+                    [
+                        -0.644658,
+                        44.851089
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue de la Libération",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-de-la-libération",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
                     [
                         -0.644658,
                         44.851089
@@ -1605,6 +1852,26 @@
                         -0.639288,
                         44.842489
                     ],
+                    [
+                        -0.639803,
+                        44.840283
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue du Liveau et rue du Jard",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#rue-du-liveau-et-rue-du-jard",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
                     [
                         -0.639803,
                         44.840283
@@ -1682,6 +1949,30 @@
                         44.814674
                     ],
                     [
+                        -0.635134,
+                        44.814091
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue Pierre Mendès-France",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-pierre-mendès-france",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.635134,
+                        44.814091
+                    ],
+                    [
                         -0.635356,
                         44.813749
                     ],
@@ -1717,10 +2008,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Périphérique Ouest",
+                "name": "Avenue Roger Cohé et avenue Jean Jaurès",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#avenue-roger-cohé-et-avenue-jean-jaurès",
                 "quality": "satisfactory"
             }
         }

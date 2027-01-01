@@ -25,7 +25,10 @@
   "sources": {
     "openmaptiles": {
       "type": "vector",
-      "url": "https://openmaptiles.geo.data.gouv.fr/data/france-vector.json"
+      "tiles": ["https://openmaptiles.data.gouv.fr/data/france-vector/{z}/{x}/{y}.pbf"],
+      "minzoom": 0,
+      "maxzoom": 14,
+      "attribution": "<a href=\"https://www.data.gouv.fr/\" target=\"_blank\">&copy; DINUM (data.gouv.fr)</a> <a href=\"https://www.openmaptiles.org/\" target=\"_blank\">&copy; OpenMapTiles</a> <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\">&copy; Contributeurs OpenStreetMap</a>"
     }
   },
   "sprite": "https://openmaptiles.github.io/osm-bright-gl-style/sprite",
@@ -2170,7 +2173,8 @@
         "village",
         "state",
         "country",
-        "continent"
+        "continent",
+        "island"
       ],
       "layout": {
         "text-field": "{name:latin}\n{name:nonlatin}",
@@ -2186,6 +2190,36 @@
         "text-halo-color": "rgba(255,255,255,0.8)",
         "text-halo-width": 1.2
       }
+    },
+    {
+      "id": "place-island",
+      "type": "symbol",
+      "metadata": {
+        "mapbox:group": "1444849242106.713"
+      },
+      "source": "openmaptiles",
+      "source-layer": "place",
+      "filter": ["==", "class", "island"],
+      "layout": {
+        "text-field": "{name:latin}",
+        "text-font": ["Noto Sans Italic"],
+        "text-letter-spacing": 0.05,
+        "text-max-width": 8,
+        "text-size": {
+          "base": 1.2,
+          "stops": [
+            [13, 9],
+            [16, 12]
+          ]
+        },
+        "visibility": "visible"
+      },
+      "paint": {
+        "text-color": "#6b8a6b",
+        "text-halo-color": "rgba(255,255,255,0.7)",
+        "text-halo-width": 1
+      },
+      "minzoom": 16
     },
     {
       "id": "place-village",

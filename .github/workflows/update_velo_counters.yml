@@ -3,33 +3,55 @@ name: Update Velo Counters
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 6 1 * *' # every 1st day of each month
+    - cron: '7 16 1 * *'
+
+# La PR est créée avec un token GitHub App (cyclopolis-bot) pour que ça lance la CI
+permissions:
+  contents: read
 
 jobs:
   update_counters:
+    # pas de compteurs à Bordeaux : tâche propre à Cyclopolis
+    if: github.repository == 'lavilleavelo/cyclopolis'
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
-          node-version: 20
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
 
       - name: Install Dependencies
-        run: npm install
+        run: pnpm install --frozen-lockfile
 
       - name: Run Update Counters Script
         run: node .github/scripts/update-velo-counters.js
+        env:
+          COUNTERS_REPORT_PATH: ${{ runner.temp }}/counters-report.md
+
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@v4
+        uses: peter-evans/create-pull-request@v8
         with:
-          commit-message: "[Automatique] Mise à jour des compteurs vélo"
-          title: "Compteurs - Mise à jour automatique des compteurs vélo"
-          body: "Mise à jour automatique des compteurs via une github action."
+          token: ${{ steps.app-token.outputs.token }}
+          commit-message: '[Automatique] Mise à jour des compteurs vélo'
+          title: 'Compteurs - Mise à jour automatique des compteurs vélo'
+          body-path: ${{ runner.temp }}/counters-report.md
           base: main
           branch: update-counters-${{ github.run_id }}
           delete-branch: true
+          reviewers: StephaneColson

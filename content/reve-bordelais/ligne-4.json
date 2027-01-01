@@ -96,7 +96,7 @@
                 "name": "Cenon",
                 "status": "under-study",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#cenon",
+                "link": "/reve-4#chemin-de-lissandre",
                 "quality": "satisfactory"
             }
         },
@@ -158,7 +158,7 @@
             "properties": {
                 "line": 4,
                 "name": "Parkway 2",
-                "status": "wip",
+                "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#parkway",
                 "quality": "satisfactory",
@@ -191,7 +191,7 @@
             "properties": {
                 "line": 4,
                 "name": "Parkway 3",
-                "status": "wip",
+                "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#parkway",
                 "quality": "satisfactory"
@@ -254,6 +254,27 @@
                     [
                         -0.560367,
                         44.839986
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 4,
+                "name": "Place Stalingrad (quai Deschamps)",
+                "status": "done",
+                "doneAt": "22/06/2026",
+                "type": "bidirectionnelle",
+                "link": "/reve-4#place-stalingrad",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.560367,
+                        44.839986
                     ],
                     [
                         -0.562041,
@@ -263,7 +284,7 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Place Stalingrad",
+                "name": "Place Stalingrad (quai des Queyries)",
                 "status": "wip",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#place-stalingrad",
@@ -330,10 +351,10 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Avenue Mirieux de Labarre",
+                "name": "Avenue Mirieu de Labarre",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#avenue-mirieux-de-labarre",
+                "link": "/reve-4#avenue-mirieu-de-labarre",
                 "quality": "satisfactory",
                 "doneAt": "01/01/2025"
             }
@@ -387,11 +408,11 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Avenue Mirieux de Labarre (Fin du ReVE n°4)",
+                "name": "Avenue Mirieu de Labarre (Fin du ReVE n°4)",
                 "status": "done",
                 "doneAt": "01/01/2025",
                 "type": "voie-verte",
-                "link": "/reve-4#avenue-mirieux-de-labarre-fin-du-reve-n°4",
+                "link": "/reve-4#avenue-mirieu-de-labarre-fin-du-reve-n4",
                 "quality": "satisfactory"
             }
         },
@@ -488,10 +509,10 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Rue Gustave Eiffel",
+                "name": "Rue Louis Blériot (centre commercial)",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#rue-gustave-eiffel",
+                "link": "/reve-4#rue-louis-blériot-centre-commercial",
                 "quality": "satisfactory",
                 "doneAt": "01/12/2025"
             }
@@ -561,7 +582,7 @@
                 "name": "Entre giratoire Côte de la Garonne et le giratoire Puy Pla",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#bassens",
+                "link": "/reve-4#quai-français",
                 "quality": "satisfactory",
                 "doneAt": "01/11/2025"
             }
@@ -1129,7 +1150,8 @@
                 "type": "bidirectionnelle",
                 "link": "/reve-4#avenue-simone-veil",
                 "quality": "satisfactory",
-                "status": "wip"
+                "status": "done",
+                "doneAt": "01/08/2026"
             }
         }
     ]

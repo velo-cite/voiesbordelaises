@@ -14,7 +14,7 @@ description: De Bordeaux jusqu'à Pessac Bersol en passant par le campus
 Les études sont en cours. Des pistes unidirectionnelles devraient être réalisées.
 
 ### Avenue Haut-Lévêque
-Des pistes unidirectionnelles ont été réalisé en 2020.
+Des pistes unidirectionnelles ont été réalisées en 2020. On ne sait pas encore si elles seront revues dans le cadre du ReVE.
 Ce tronçon est commun avec la :line-link{line=2}.
 
 ### Avenue Gustave Eiffel
@@ -37,7 +37,11 @@ Elle relie presque le campus à la :line-link{line=9} en passant par la future h
 
 ### Bus Express Pellegrin - Malartic
 Une partie du ReVE 8 partage son itinéraire avec le Bus Express Pellegrin-Malartic.
-Les études du ReVE sur ce tronçon sont d'ailleurs réalisées dans le cadre du BEx.
+Les études du ReVE sur ce tronçon, réalisées dans le cadre du BEx, sont terminées. Les travaux se dérouleront d'ici 2028.
+
+### Stade Chaban-Delmas
+Le ReVE passera par les rues de la Béchade, de Lauradey et Mestrezat.  
+Des aménagements cyclables existent sur une partie du parcours. On ne sait pas encore s'ils seront revus.
 
 ### Vélorue Dandicolle
 

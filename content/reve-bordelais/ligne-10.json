@@ -32,8 +32,112 @@
                 "type": "LineString",
                 "coordinates": [
                     [
-                        -0.602931,
-                        44.830644
+                        -0.60376,
+                        44.8302
+                    ],
+                    [
+                        -0.603776,
+                        44.830152
+                    ],
+                    [
+                        -0.603735,
+                        44.830069
+                    ],
+                    [
+                        -0.603684,
+                        44.830024
+                    ],
+                    [
+                        -0.603572,
+                        44.83
+                    ],
+                    [
+                        -0.603298,
+                        44.829952
+                    ],
+                    [
+                        -0.603197,
+                        44.829935
+                    ],
+                    [
+                        -0.603118,
+                        44.829945
+                    ],
+                    [
+                        -0.603057,
+                        44.829962
+                    ],
+                    [
+                        -0.602975,
+                        44.830006
+                    ],
+                    [
+                        -0.602923,
+                        44.830081
+                    ],
+                    [
+                        -0.602853,
+                        44.830267
+                    ],
+                    [
+                        -0.602796,
+                        44.830429
+                    ],
+                    [
+                        -0.602829,
+                        44.830506
+                    ],
+                    [
+                        -0.602899,
+                        44.830578
+                    ],
+                    [
+                        -0.603035,
+                        44.830629
+                    ],
+                    [
+                        -0.603382,
+                        44.83069
+                    ],
+                    [
+                        -0.603482,
+                        44.830674
+                    ],
+                    [
+                        -0.603553,
+                        44.830648
+                    ],
+                    [
+                        -0.603631,
+                        44.830581
+                    ],
+                    [
+                        -0.603704,
+                        44.830373
+                    ],
+                    [
+                        -0.60376,
+                        44.8302
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 10,
+                "name": "Place Amélie Raba-Léon",
+                "status": "wip",
+                "type": "bilaterale",
+                "link": "/reve-10#place-amélie-raba-léon",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.602829,
+                        44.830506
                     ],
                     [
                         -0.602446,
@@ -52,7 +156,7 @@
             "properties": {
                 "line": 10,
                 "name": "Boulevard George Pompidou",
-                "status": "under-study",
+                "status": "wip",
                 "type": "bilaterale",
                 "link": "/reve-10#boulevard-george-pompidou",
                 "quality": "satisfactory"
@@ -78,7 +182,7 @@
                 "name": "Traversée Boulevard",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-10#les-tronçons-douest-en-est",
+                "link": "/reve-10#traversée-du-boulevard-antoine-gautier",
                 "quality": "satisfactory"
             }
         },
@@ -110,7 +214,7 @@
                 "name": "Rue Larminat et Cours Juin ",
                 "status": "done",
                 "type": "inconnu",
-                "link": "/reve-10#les-tronçons-douest-en-est",
+                "link": "/reve-10#rue-larminat-et-cours-juin",
                 "quality": "satisfactory",
                 "doneAt": "01/03/2020"
             }
@@ -231,6 +335,26 @@
                     [
                         -0.649309,
                         44.820081
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 10,
+                "name": "Avenue François Mitterrand (Boulevard Technologique - Bon Air)",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-10#avenue-françois-mitterrand",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.649309,
+                        44.820081
                     ],
                     [
                         -0.645576,
@@ -239,6 +363,30 @@
                     [
                         -0.643044,
                         44.823643
+                    ],
+                    [
+                        -0.6369,
+                        44.824099
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 10,
+                "name": "Avenue François Mitterrand (Bon Air - Mendès-France)",
+                "status": "wip",
+                "type": "voie-verte",
+                "link": "/reve-10#avenue-françois-mitterrand",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.6369,
+                        44.824099
                     ],
                     [
                         -0.636477,
@@ -260,7 +408,7 @@
             },
             "properties": {
                 "line": 10,
-                "name": "Avenue François Mitterrand",
+                "name": "Avenue François Mitterrand (Mendès-France - Beauséjour)",
                 "status": "under-study",
                 "type": "inconnu",
                 "link": "/reve-10#avenue-françois-mitterrand",
@@ -305,12 +453,8 @@
                         44.830065
                     ],
                     [
-                        -0.603261,
-                        44.83037
-                    ],
-                    [
-                        -0.602931,
-                        44.830644
+                        -0.60376,
+                        44.8302
                     ]
                 ]
             },
@@ -319,7 +463,7 @@
                 "name": "Le long du tram A",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-10#les-tronçons-douest-en-est",
+                "link": "/reve-10#le-long-du-tram-a",
                 "quality": "satisfactory"
             }
         }

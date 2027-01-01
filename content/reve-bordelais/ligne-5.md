@@ -19,7 +19,7 @@ caption: capture d'écran du dossier de concertation (structure végétale)
 ::
 
 Une concertation a eu lieu pour la [place Stalingrad](https://participation.bordeaux-metropole.fr/processes/projet-6509).
-Les travaux devraient être lancés à l'été 2025. 
+Les travaux sont terminés depuis mars 2026 sur le tracé de la ligne 5.
 
 #### Avenue Thiers
 À l'étude 2021, une bande cyclable XXL devrait remplacer le couloir de bus, comme sur le cours du Maréchal Juin.
@@ -35,13 +35,25 @@ caption: Photo de l'arrêt de bus avancé à Cenon (ReVE 5)
 Inauguré en novembre 2024, ce tronçon avec un arrêt de bus avancé permet de résoudre les conflits avec les piéton·nes accédant à la gare.
 
 #### Cote 4 pavillons
-Existant, la cote des 4 pavillons ne devrait pas être revue.  
+::content-image
+---
+imageUrl: /reve/5/reve-5-cote-4-pavillons.jpg
+caption: ReVE 5 - la piste bidirectionnelle au pied de la côte des 4 pavillons, à Cenon (juillet 2023)
+credit: Vélo-Cité
+---
+::
+La piste de la côte des 4 pavillons a été construite en 2003. Elle ne sera pas refaite dans le cadre du ReVE.
 
 #### Polyclinique Bordeaux Rive Droite
-::banner{type="wip"}
-Les travaux ont été démarrés à l'été 2025.
+::content-image
+---
+imageUrl: /reve/5/reve-5-polyclinique.jpg
+caption: ReVE 5 - la nouvelle voie verte le long du tram, près de la polyclinique Bordeaux Rive Droite, en fin de travaux (décembre 2025)
+credit: Vélo-Cité
+---
 ::
-Une voie verte est en cours de création afin de permettre la continuité cyclable le long de la polyclinique, sans en faire le tour, pour continuer sur l'avenue Carnot.
+Une voie verte a été créée le long de la polyclinique.
+Elle assure la continuité cyclable vers l'avenue Carnot, sans avoir à faire le tour de la polyclinique.
 
 #### Avenue Carnot - Avenue Kennedy
 Une concertation a eu lieu pour les [avenues Carnot et Kennedy](https://participation.bordeaux-metropole.fr/processes/projet-6095).
@@ -87,11 +99,27 @@ En attendant ces travaux, une amélioration de l'existant est en cours d'étude.
 
 ### Artigues-près-Bordeaux
 
+#### Échangeur 26
+::content-image
+---
+imageUrl: /reve/5/reve-5-echangeur-26.jpg
+caption: ReVE 5 - la voie verte de l'échangeur 26, à Artigues-près-Bordeaux (janvier 2026)
+credit: Vélotaffeurs Tressois
+---
+::
+La voie verte entre le giratoire de l'avenue de l'Église Romane et l'échangeur 26 de la rocade a rouvert en janvier 2026.  
+Elle a été élargie, avec un nouvel enrobé et un éclairage. Elle est désormais à double sens.
+
+#### Avenue de la Prairie
+Le ReVE est à l'étude sur l'avenue de la Prairie et sur le reste de l'avenue du Périgord.  
+Des voies vertes devraient être réalisées sur ces 1,3 km.
+
 #### Avenue du Périgord
 Un premier tronçon a été mis en place en 2022 sur l'avenue du Périgord.  
-Une voie verte a été réalisée le long de l'avenue existante.  
-Le ReVE est actuellement à l'étude pour le reste de la ville.  
-Des voies vertes devraient être réalisées sur les 2km restants.
+Une voie verte a été réalisée le long de l'avenue existante.
+
+#### Le Poteau d'Yvrac
+Ce tronçon n'est pas traité pour le moment.
 
 
 ## Fil d'actu

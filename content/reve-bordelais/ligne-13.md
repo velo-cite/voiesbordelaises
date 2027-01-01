@@ -45,6 +45,7 @@ La voie verte existante, dans un cadre vert va être remplacée par un couloir d
 Une piste bidirectionnelle existe sur la rue Jules Guesde.  
 Cependant, un court tronçon ne dispose d'aucun aménagement, malgré une refection récente de la voie. Il devrait être amélioré prochainement.
 
-### Boulevard Jolie-Curie
+### Boulevard Joliot-Curie
 
-Étudié avec la :line-link{line=6}, le boulevard Jolie-Curie sera revu avec l'intégration d'une piste cyclable bidirectionnelle.
+Étudié avec la :line-link{line=6}, le boulevard Joliot-Curie sera revu avec l'intégration d'une piste cyclable bidirectionnelle.  
+Les travaux suivront ceux du boulevard de l'Entre-deux-Mers, commencés en juin 2026.

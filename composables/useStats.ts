@@ -1,27 +1,47 @@
-import { groupBy } from '../helpers/helpers';
-import { isLineStringFeature, type Feature, type Geojson, type LaneType, type LineStringFeature, type LaneQuality, isDangerFeature } from '../types';
+import type { Collections } from '@nuxt/content';
+import { groupBy } from '~/helpers/helpers';
+import { isLineStringFeature, type LaneType, type LaneQuality, isDangerFeature, type LaneStatus } from '~/types';
+
+const featureStatusOrder = [
+  'done',
+  'variante',
+  'tested',
+  'wip',
+  'planned',
+  'postponed',
+  'variante-postponed',
+  'unknown',
+  'under-study',
+  'canceled',
+];
+
+const getFeatureSortKey = (feature: Collections['voiesCyclablesGeojson']['features'][0]) => {
+  const id = feature.properties.id ?? '';
+  const line = feature.properties.line ?? 0;
+  const status = featureStatusOrder.indexOf(feature.properties.status);
+  return [status, id, line].join('|');
+};
 
 export const useStats = () => {
-  function getAllUniqLineStrings(voies: Geojson[]) {
-    return voies
-      .map(voie => voie.features)
-      .flat()
-      .filter(isLineStringFeature)
-      .filter((feature, index, sections) => {
-        if (feature.properties.id === undefined) {
-          return true;
-        }
-        if (feature.properties.id === 'variante2') {
-          return false;
-        }
+  function getAllUniqLineStrings(voies: Collections['voiesCyclablesGeojson'][]) {
+    const lineStrings = voies
+      .flatMap((voie) => voie.features)
+      .filter((feature) => isLineStringFeature(feature))
+      .sort((a, b) => getFeatureSortKey(a).localeCompare(getFeatureSortKey(b)));
 
-        return index === sections.findIndex(section => section.properties.id === feature.properties.id);
-      });
+    const seen = new Set<string>();
+    return lineStrings.filter((feature) => {
+      const id = feature.properties.id;
+      if (id === undefined) return true;
+      if (seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
   }
 
-  function getAllUniqDangers(voies: Geojson[]) {
+  function getAllUniqDangers(voies: Collections['voiesCyclablesGeojson'][]) {
     return voies
-      .map(voie => voie.features)
+      .map((voie) => voie.features)
       .flat()
       .filter(isDangerFeature)
       .filter((feature, index, sections) => {
@@ -29,7 +49,7 @@ export const useStats = () => {
           return true;
         }
 
-        return index === sections.findIndex(section => section.properties.id === feature.properties.id);
+        return index === sections.findIndex((section) => section.properties.id === feature.properties.id);
       });
   }
 
@@ -37,13 +57,13 @@ export const useStats = () => {
    * retourne la somme des distances de tous les tronçons passé en paramètre.
    * Attention : pas de notion de dédoublonnage ici.
    */
-  function getDistance({ features }: { features: Feature[] }): number {
-    return features.reduce((acc: number, feature: Feature) => {
+  function getDistance({ features }: { features: Collections['voiesCyclablesGeojson']['features'] }): number {
+    return features.reduce((acc: number, feature: Collections['voiesCyclablesGeojson']['features'][0]) => {
       return acc + getLineStringDistance(feature);
     }, 0);
   }
 
-  function getLineStringDistance(feature: Feature) {
+  function getLineStringDistance(feature: Collections['voiesCyclablesGeojson']['features'][0]) {
     if (feature.geometry.type !== 'LineString') {
       throw new Error('[getLineStringDistance] Feature must be a LineString');
     }
@@ -52,8 +72,13 @@ export const useStats = () => {
     const coordinates = feature.geometry.coordinates;
 
     for (let i = 0; i < coordinates.length - 1; i++) {
-      const [lon1, lat1] = coordinates[i];
-      const [lon2, lat2] = coordinates[i + 1];
+      const coord1 = coordinates[i];
+      const coord2 = coordinates[i + 1];
+      if (!Array.isArray(coord1) || !Array.isArray(coord2)) {
+        throw new Error('[getLineStringDistance] Invalid coordinate format');
+      }
+      const [lon1, lat1] = coord1;
+      const [lon2, lat2] = coord2;
       distance += haversine(lat1, lon1, lat2, lon2);
     }
 
@@ -97,34 +122,24 @@ export const useStats = () => {
    * retourne la somme des distances de tous les tronçons passé en paramètre, aprèds avoir retiré les doublons.
    * un doublon est un tronçon commun entre 2 VLs
    */
-  function getTotalDistance(voies: Geojson[]) {
+  function getTotalDistance(voies: Collections['voiesCyclablesGeojson'][]) {
     const features = getAllUniqLineStrings(voies);
     return getDistance({ features });
   }
 
-  function getStats(voies: Geojson[]) {
-    type Stat = {
-      name: string,
-      distance: number,
-      percent: number,
-      class: string
-    };
-    type Stats = {
-      done: Stat;
-      wip: Stat;
-      etude: Stat;
-      planned: Stat;
-      postponed?: Stat; // Ajout explicite de postponed comme optionnel
-    };
+  type Stat = { name: string; distance: number; percent: number; class: string; link: string };
+  type Stats = { done: Stat; wip: Stat; etude: Stat; planned: Stat; postponed?: Stat };
+
+  function getStats(voies: Collections['voiesCyclablesGeojson'][]): Stats {
     const features = getAllUniqLineStrings(voies);
-    const doneFeatures = features.filter(feature => feature.properties.status === 'done');
-    const underStudyFeatures = features.filter(feature => feature.properties.status === 'under-study');
-    const wipFeatures = features.filter(feature => ['wip', 'tested'].includes(feature.properties.status));
-    const plannedFeatures = features.filter(feature =>
-      ['planned', 'unknown', 'variante'].includes(feature.properties.status)
+    const doneFeatures = features.filter((feature) => feature.properties.status === 'done');
+    const underStudyFeatures = features.filter((feature) => feature.properties.status === 'under-study');
+    const wipFeatures = features.filter((feature) => ['wip', 'tested'].includes(feature.properties.status ?? ''));
+    const plannedFeatures = features.filter((feature) =>
+      ['planned', 'unknown', 'variante'].includes(feature.properties.status ?? ''),
     );
-    const postponedFeatures = features.filter(feature =>
-      ['postponed', 'variante-postponed'].includes(feature.properties.status)
+    const postponedFeatures = features.filter((feature) =>
+      ['postponed', 'variante-postponed'].includes(feature.properties.status ?? ''),
     );
 
     const totalDistance = getDistance({ features });
@@ -138,31 +153,47 @@ export const useStats = () => {
       return Math.round((distance / totalDistance) * 100);
     }
 
+    const generateLink = (statuses: LaneStatus[]) => {
+      let link = `/carte-interactive?statuses=${statuses.join(',')}&modal=filters`;
+
+      if (voies.length === 1) {
+        const voie = voies[0]?.features[0]?.properties?.line;
+        if (voie) {
+          link += `&lines=${voie}`;
+        }
+      }
+      return link;
+    };
+
     const stats: Stats = {
       done: {
         name: 'Réalisés',
         distance: doneDistance,
         percent: getPercent(doneDistance),
-        class: 'text-lvv-blue-600 font-semibold'
+        class: 'text-lvv-blue-600 font-semibold',
+        link: generateLink(['done']),
       },
       wip: {
         name: 'En travaux',
         distance: wipDistance,
         percent: getPercent(wipDistance),
-        class: 'text-lvv-blue-600 font-normal'
+        class: 'text-lvv-blue-600 font-normal',
+        link: generateLink(['wip', 'tested']),
       },
       etude: {
-        name: 'À l\'étude',
+        name: "À l'étude",
         distance: underStudyDistance,
         percent: getPercent(underStudyDistance),
-        class: 'text-lvv-blue-600 font-normal'
+        class: 'text-lvv-blue-600 font-normal',
+        link: generateLink(['under-study']),
       },
       planned: {
         name: 'Prévus',
         distance: plannedDistance,
         percent: getPercent(plannedDistance),
-        class: 'text-black font-semibold'
-      }
+        class: 'text-black font-semibold',
+        link: generateLink(['planned', 'variante', 'unknown']),
+      },
     };
 
     if (postponedDistance) {
@@ -170,23 +201,48 @@ export const useStats = () => {
         name: 'Reportés',
         distance: postponedDistance,
         percent: getPercent(postponedDistance),
-        class: 'text-lvv-pink font-semibold'
+        class: 'text-lvv-pink font-semibold',
+        link: generateLink(['postponed', 'variante-postponed']),
       };
     }
+
     return stats;
   }
 
-  function getStatsQuality(voies: Geojson[]): { distance: number; percent: number; dangerCount: number } {
+  function getStatsQuality(voies: Collections['voiesCyclablesGeojson'][]): {
+    unsatisfactoryDistance: number;
+    postponed: boolean;
+    percent: number;
+    dangerCount: number;
+    unsatisfactoryLink: string;
+  } {
     const features = getAllUniqLineStrings(voies);
     const dangers = getAllUniqDangers(voies);
     const totalDistance = getDistance({ features });
-    const unsatisfactoryFeatures = features.filter(feature => feature.properties.quality === 'unsatisfactory');
+    const unsatisfactoryFeatures = features.filter((feature) => feature.properties.quality === 'unsatisfactory');
     const unsatisfactoryDistance = getDistance({ features: unsatisfactoryFeatures });
+    const postponedFeatures = features.filter((feature) => feature.properties.status === 'postponed');
+    const postponedDistance = getDistance({ features: postponedFeatures });
+
+    const percent = totalDistance === 0 ? 0 : Math.round((unsatisfactoryDistance / totalDistance) * 100);
+
+    const generateUnsatisfactoryLink = () => {
+      let link = '/carte-interactive?modal=filters&qualities=unsatisfactory';
+      if (voies.length === 1) {
+        const voie = voies[0]?.features[0]?.properties?.line;
+        if (voie) {
+          link += `&lines=${voie}`;
+        }
+      }
+      return link;
+    };
 
     return {
-      distance: unsatisfactoryDistance,
-      percent: Math.round((unsatisfactoryDistance / totalDistance) * 100),
-      dangerCount: dangers.length
+      unsatisfactoryDistance,
+      postponed: unsatisfactoryDistance === postponedDistance,
+      percent,
+      dangerCount: dangers.length,
+      unsatisfactoryLink: generateUnsatisfactoryLink(),
     };
   }
 
@@ -200,15 +256,15 @@ export const useStats = () => {
     'bandes-cyclables': 'Bandes cyclables',
     'zone-de-rencontre': 'Zone de rencontre',
     aucun: 'Aucun',
-    inconnu: 'Inconnu'
+    inconnu: 'Inconnu',
   };
 
   const qualityNames: Record<LaneQuality, string> = {
     unsatisfactory: 'Non satisfaisant',
-    satisfactory: 'Satisfaisant'
+    satisfactory: 'Satisfaisant',
   };
 
-  function getStatsByTypology(voies: Geojson[]) {
+  function getStatsByTypology(voies: Collections['voiesCyclablesGeojson'][]) {
     const lineStringFeatures = getAllUniqLineStrings(voies);
     const totalDistance = getDistance({ features: lineStringFeatures });
 
@@ -216,23 +272,28 @@ export const useStats = () => {
       return Math.round((distance / totalDistance) * 100);
     }
 
-    const featuresByType = groupBy<LineStringFeature, LaneType>(lineStringFeatures, feature => feature.properties.type);
+    const featuresByType = groupBy<
+      Collections['voiesCyclablesGeojson']['features'][0],
+      Collections['voiesCyclablesGeojson']['features'][0]['properties']['type']
+    >(lineStringFeatures, (feature) => feature.properties.type);
+
     return Object.entries(featuresByType)
       .map(([type, features]) => {
         const distance = getDistance({ features });
         const percent = getPercent(distance);
         return {
           name: typologyNames[type as LaneType],
-          percent
+          percent,
         };
       })
-      .filter(stat => stat.percent > 0) // on ne veut pas afficher les types à 0% (arrondis)
+      .filter((stat) => stat.percent > 0) // on ne veut pas afficher les types à 0% (arrondis)
       .sort((a, b) => b.percent - a.percent); // plus grandes barres en haut, plus propre
   }
 
   return {
     getAllUniqLineStrings,
     getDistance,
+    getLineStringDistance,
     getTotalDistance,
     getStats,
     getStatsByTypology,
@@ -240,6 +301,6 @@ export const useStats = () => {
     displayPercent,
     typologyNames,
     qualityNames,
-    getStatsQuality
+    getStatsQuality,
   };
 };

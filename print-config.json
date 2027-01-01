@@ -1,0 +1,55 @@
+{
+  "title": "Le ReVE bordelais",
+  "message": "Une initiative de l'association Vélo-Cité Bordeaux Métropole pour suivre le développement du nouveau réseau vélo sécurisé bordelais.",
+  "showOverviewPlan": true,
+  "overviewPlan": {
+    "default": "officiel",
+    "plans": [
+      {
+        "id": "officiel",
+        "label": "Plan officiel",
+        "caption": "Plan officiel du ReVE (2023)",
+        "url": "https://www.bordeaux-metropole.fr/sites/MET-BXMETRO-DRUPAL/files/styles/paragraphe_media_image_video_x2/public/2023-07/carte_parcours_ReVE_velo_06_06_2023.jpg"
+      }
+    ],
+    "widthMm": 110,
+    "imageSize": {
+      "width": 1300,
+      "height": 920
+    },
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "width": 1300,
+      "height": 920
+    }
+  },
+  "format": "A2",
+  "orientation": "landscape",
+  "marginMm": 2,
+  "scaleDenominator": 60000,
+  "center": [-0.634, 44.857],
+  "dpi": 300,
+  "symbolScale": 1,
+  "lineWidthScale": 0.9,
+  "crossIconSize": 0.85,
+  "crossLineWidth": 2.2,
+  "constructionIconSize": 0.38,
+  "statusTextSize": 6.5,
+  "detailZoomOffset": 0.5,
+  "extraTileZoom": 1,
+  "paperBasemap": true,
+  "labelFonts": {
+    "street": "Roboto Condensed Bold",
+    "commune": "Roboto Bold",
+    "neighbourhood": "Roboto Condensed Bold"
+  },
+  "neighbourhoodTextSize": 6.5,
+  "streetTextSize": 6,
+  "hiddenPlaces": [],
+  "placeOffsets": {},
+  "streetOffsets": {},
+  "priorityStreets": [],
+  "hiddenStreets": [],
+  "extraStreetLabels": []
+}

@@ -12,12 +12,16 @@ description: Le Taillan-Médoc - Villenave d'Ornon
 
 ### Le Taillan Médoc
 
+#### Avenue de Soulac nord
+Des pistes existent le long de l'avenue.  
+On ne sait pas encore si elles seront revues dans le cadre du ReVE.
+
 #### Avenue de Soulac
 ::content-image
 ---
 imageUrl: /reve/2/avenue-de-soulac.jpg
-caption: Aperçu de la futur configuration de l'avenue de Soulac
-credit: Ville du Haillan - Facebook
+caption: ReVE 2 - voie verte de l'avenue de Soulac
+credit: Vélo-Cité
 ---
 ::
 Les travaux ont été réalisés entre 2025 et 2026. Deux voies vertes de 3 mètres de large ont été créées de chaque côté de l’avenue de Soulac.
@@ -27,13 +31,18 @@ https://www.sudouest.fr/politique/urbanisme/gironde-l-avenue-de-soulac-est-en-ch
 ### Eysines
 
 #### Cantinolle
-::banner{type="wip"}
-Les travaux sont en cours. Le giratoire est d'ores et déjà utilisable à vélo.
+::content-image
+---
+imageUrl: /reve/2/reve-2-cantinolle.jpg
+caption: ReVE 2 - vue du projet de giratoire de Cantinolle
+credit: In Situa
+---
 ::
-La très dangereuse intersection de Cantinolle va être entièrement reconfigurée à partir de mars 2025.
-Elle sera transformée en giratoire "à la hollandaise".
-Deux voies vertes feront le tour du giratoire.
-Les cyclistes ne devraient être prioritaires que sur le côté est du rond-point.
+
+Autrefois très dangereuse, l'intersection de Cantinolle a été transformée en giratoire "à la hollandaise". Il est en service depuis mars 2026.  
+Deux voies vertes font le tour du giratoire.  
+Avec l'avenue de Soulac, aménagée au même moment, la ligne 2 est désormais circulable dans ce secteur.
+
 https://www.sudouest.fr/gironde/eysines/gironde-des-travaux-vont-transformer-le-carrefour-de-cantinolle-en-giratoire-entre-eysines-le-haillan-et-le-taillan-22221743.php
 
 #### Connexion Cantinolle Route de Lacanau
@@ -63,33 +72,73 @@ La piste existante de l'avenue Roland Garros sera labellisée en l’état, apr�
 
 ### Pessac
 
+#### Allée Charles Darwin
+::content-image
+---
+imageUrl: /reve/2/reve-2-allee-darwin.jpg
+caption: ReVE 2 - la voie verte de l'allée Charles Darwin
+credit: Vélo-Cité
+---
+::
+
+La voie verte de l'allée Darwin, à la limite de Mérignac et de Pessac, est ouverte depuis février 2026.  
+Large de 3,40 à 4m, elle est séparée de la chaussée par des barrières en bois et de la végétation.  
+Elle relie l'avenue François Mitterrand au parc de Bourgailh.
+
 #### Parc de Bourgailh
 Ce tronçon de 1000m est une voie verte en béton de 4m de large. Il longe la ligne haute tension et permet de relier la sortie 10 de la rocade à Pessac Alouette.
-Étant pour le moment isolé, il ne dispose pas de la signalétique ReVE.
 
-L'allée Darwin est en cours de travaux.
-Ce sera une voie verte de 3,40 à 4m de large séparée de la chaussée par des barrières en bois et de la végétation.
+Avec l'ouverture de l'allée Darwin, il n'est plus isolé : la signalétique ReVE est en place sur 2km, de l'avenue François Mitterrand à l'avenue de Beutre.
 
 #### Rue des Frères Rouyère
 Ce tronçon sera labellisé en l'état, en utilisant la piste bidirectionnelle existante.
 
 #### Avenue de Beutre
-L'avenue de Beutre pourrait être labellisée en l'état, en utilisant les bandes existantes.
+::content-image
+---
+imageUrl: /reve/2/reve-2-avenue-de-beutre.jpg
+caption: ReVE 2 - piste bidirectionnelle de l'avenue de Beutre, pendant les travaux (décembre 2025)
+credit: Vélo-Cité
+---
+::
+La partie entre le carrefour de l'Alouette et la rue de Locarno a été refaite, avec une piste bidirectionnelle.  
+Le reste de l'avenue de Beutre pourrait être labellisé en l'état, en utilisant les bandes existantes.
 
 #### Carrefour Alouette
 Projet en cours d'études.  
 Des pistes bidirectionnelles pourraient voir le jour au nord et à l'est du carrefour.
 
 #### Haut Lévèque
-En attente d'informations.
+Des pistes unidirectionnelles ont été réalisées en 2020 sur la partie commune avec la :line-link{line=8}.  
+On ne sait pas encore si elles seront revues dans le cadre du ReVE.
+
+#### Avenue Gustave Eiffel
+Les études sont en cours.  
+Ce tronçon est commun avec la :line-link{line=8}.
 
 #### Avenue de Broglie
 Des pistes bilatérales sont en cours de construction.
 
+::content-image
+---
+imageUrl: /reve/2/reve-2-avenue-de-broglie-1.jpg
+caption: ReVE 2 - travaux sur l'avenue de Broglie, vers la passerelle de l'A63 (mars 2025)
+credit: Vélo-Cité
+---
+::
+
 #### Passerelle au-dessus de l'A63
+::content-image
+---
+imageUrl: /reve/2/reve-2-passerelle-a63.jpg
+caption: ReVE 2 - la passerelle au-dessus de l'A63
+credit: Bordeaux Métropole - Charlotte Barbier
+---
+::
 Cette passerelle a été achevée à l'été 2024.  
 Elle permet de relier Pessac Bersol à Gradignan.  
-Une voie verte a été réalisée entre la passerelle et l’avenue de la Grande Lande, elle contourne le Leroy Merlin.
+Une voie verte a été réalisée entre la passerelle et l’avenue de la Grande Lande, elle contourne le Leroy Merlin.  
+[En savoir plus sur la passerelle (Bordeaux Métropole)](https://sedeplacer.bordeaux-metropole.fr/actualites/a-pied-a-velo-traversez-la63)
 
 
 ### Gradignan 
@@ -126,7 +175,3 @@ Cette configuration entraine cependant des difficultés d'insertion dans la pist
 #### Continuité ?
 
 La ligne 2 du ReVE devrait être prolongée pour être connectée à la ligne 14.
-
-### *Concertation*
-La concertation publique sur ce tronçon s'est tenue du 03/10 au 04/11/2022.
-[Voir le dossier de concertation](https://cyclopolis.lavilleavelo.org/vl2/VL2Sud_Berthelot_St-Priest.pdf)

@@ -131,7 +131,7 @@
         "name": "Boulevard de l'Entre-Deux-Mers (Rocade)",
         "status": "postponed",
         "type": "inconnu",
-        "link": "/reve-6#les-tronçons-de-louest-à-lest",
+        "link": "/reve-6#boulevard-entre-deux-mers",
         "quality": "satisfactory"
       }
     },
@@ -169,7 +169,7 @@
       "properties": {
         "line": 6,
         "name": "Boulevard de l'Entre-Deux-Mers",
-        "status": "under-study",
+        "status": "wip",
         "type": "bidirectionnelle",
         "link": "/reve-6#boulevard-entre-deux-mers",
         "quality": "satisfactory"
@@ -203,7 +203,7 @@
         "name": "Boulevard Joliot-Curie (commun 13)",
         "status": "under-study",
         "type": "bidirectionnelle",
-        "link": "/reve-6#boulevard-jolie-curie",
+        "link": "/reve-6#boulevard-joliot-curie",
         "quality": "satisfactory",
         "id": "commun-joliot-curie"
       }
@@ -244,7 +244,7 @@
         "name": "Boulevard Joliot-Curie",
         "status": "under-study",
         "type": "bidirectionnelle",
-        "link": "/reve-6#boulevard-jolie-curie",
+        "link": "/reve-6#boulevard-joliot-curie",
         "quality": "satisfactory"
       }
     }

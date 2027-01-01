@@ -135,7 +135,7 @@
                 "name": "Stade Chaban Delmas",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-8#les-tronçons",
+                "link": "/reve-8#stade-chaban-delmas",
                 "quality": "satisfactory"
             }
         },
@@ -335,7 +335,7 @@
                 "name": "ReVE 8 traversée rocade",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-8#les-tronçons",
+                "link": "/reve-8#traversée-de-la-rocade-par-le-pont-de-saige",
                 "quality": "unsatisfactory"
             }
         },
@@ -447,7 +447,7 @@
                 "name": "ReVE 8 intra rocade",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-8#les-tronçons",
+                "link": "/reve-8#saige",
                 "quality": "satisfactory"
             }
         },
