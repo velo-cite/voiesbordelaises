@@ -39,6 +39,12 @@ Entre l'avenue Pierre Mendès-France et la rue de Beauséjour, l'enrobé a été
 
 Les études sont en cours sur le reste de l'avenue.
 
+### Place Amélie Raba-Léon
+::banner{type="wip"}
+Les travaux sont en cours.
+::
+Une piste cyclable est en cours de réalisation autour de la place, à l'extérieur de la chaussée, dans le cadre du Bus Express Pellegrin Malartic.
+
 ### Boulevard George Pompidou
 ::banner{type="wip"}
 Les travaux sont en cours.
