@@ -29,7 +29,8 @@ Les études sont en cours.
 ::banner{type="wip"}
 Les travaux sont en cours.
 ::
-Des pistes bilatérales sont en cours de réalisation, dans le cadre du Bus Express Pellegrin Malartic.
+Des pistes bilatérales d'environ 2m de large sont en cours de réalisation, dans le cadre du Bus Express Pellegrin Malartic.  
+Entre les rues Laroque et Berruer, le stationnement est maintenu et aucune piste séparée n'est réalisée.
 
 ### Rue Larminat et Cours Juin
 ::content-image
