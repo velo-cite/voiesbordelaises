@@ -39,6 +39,10 @@ Entre l'avenue Pierre Mendès-France et la rue de Beauséjour, l'enrobé a été
 
 Les études sont en cours sur le reste de l'avenue.
 
+### Le long du tram A
+Le ReVE passera par l'avenue François Mitterrand et la rue de la Pelouse de Douet.  
+Des pistes et des bandes cyclables existent sur presque tout le parcours. On ne sait pas encore si elles seront revues dans le cadre du ReVE.
+
 ### Place Amélie Raba-Léon
 ::banner{type="wip"}
 Les travaux sont en cours.
@@ -65,6 +69,9 @@ credit: Vélo-Cité
 ::
 Des pistes bilatérales d'environ 2m de large sont en cours de réalisation, dans le cadre du Bus Express Pellegrin Malartic.  
 Entre les rues Laroque et Berruer, le stationnement est maintenu et aucune piste séparée n'est réalisée.
+
+### Traversée du boulevard Antoine Gautier
+La traversée se fait aujourd'hui sur des bandes cyclables. On ne sait pas encore si elle sera revue.
 
 ### Rue Larminat et Cours Juin
 ::content-image

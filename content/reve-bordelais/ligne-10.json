@@ -182,7 +182,7 @@
                 "name": "Traversée Boulevard",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-10#les-tronçons-douest-en-est",
+                "link": "/reve-10#traversée-du-boulevard-antoine-gautier",
                 "quality": "satisfactory"
             }
         },
@@ -463,7 +463,7 @@
                 "name": "Le long du tram A",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-10#les-tronçons-douest-en-est",
+                "link": "/reve-10#le-long-du-tram-a",
                 "quality": "satisfactory"
             }
         }
