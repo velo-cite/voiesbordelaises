@@ -75,6 +75,13 @@ caption: capture d'écran du dossier de concertation (structure végétale)
 Dans le cadre de l'OIM Euratlantique, le quai Deschamps a été traité afin d'intégrer une piste bidirectionnelle du ReVE.
 
 #### Le pont Simone Veil
+::content-image
+---
+imageUrl: /reve/4/reve-4-pont-simone-veil.jpg
+caption: ReVE 4 - la piste bidirectionnelle du pont Simone Veil, à droite des couloirs de bus (juillet 2024)
+credit: Vélo-Cité
+---
+::
 Le pont Simone Veil est livré. Il intègre une piste bidirectionnelle sur sa partie nord.
 Celle-ci n'est séparée de la voie de bus que par de la peinture.
 
