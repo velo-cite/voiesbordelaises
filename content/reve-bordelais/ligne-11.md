@@ -56,9 +56,10 @@ Ce tronçon, commun avec la :line-link{line=2}, est étudié dans le cadre du Bo
 
 ### Martignas
 
-Concertation en cours pour les avenues du colonel Bourgoin et du 18 juin 1940 sur les communes de Martignas-sur-Jalle et Mérignac
+Une voie verte est prévue sur les avenues du colonel Bourgoin, du 18 juin 1940, de la République et Jean Moulin.  
+La concertation est terminée. Les travaux sont annoncés à partir de 2027.
 
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6692)
+[Lien de la concertation (terminée)](https://participation.bordeaux-metropole.fr/processes/projet-6692)
 
 ## Fil d'actu
 - 16 mars 2023 : Ouverture de la concertation pour l'avenue Marcel Dassault.
