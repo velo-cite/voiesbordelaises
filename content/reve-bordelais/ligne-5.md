@@ -38,6 +38,13 @@ Inauguré en novembre 2024, ce tronçon avec un arrêt de bus avancé permet de 
 Existant, la cote des 4 pavillons ne devrait pas être revue.  
 
 #### Polyclinique Bordeaux Rive Droite
+::content-image
+---
+imageUrl: /reve/5/reve-5-polyclinique.jpg
+caption: ReVE 5 - la nouvelle voie verte le long du tram, près de la polyclinique Bordeaux Rive Droite, en fin de travaux (décembre 2025)
+credit: Vélo-Cité
+---
+::
 Une voie verte a été créée le long de la polyclinique.
 Elle assure la continuité cyclable vers l'avenue Carnot, sans avoir à faire le tour de la polyclinique.
 
