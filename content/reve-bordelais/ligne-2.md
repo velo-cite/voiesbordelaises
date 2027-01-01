@@ -97,7 +97,8 @@ caption: ReVE 2 - piste bidirectionnelle de l'avenue de Beutre, pendant les trav
 credit: Vélo-Cité
 ---
 ::
-L'avenue de Beutre pourrait être labellisée en l'état, en utilisant les bandes existantes.
+La partie entre le carrefour de l'Alouette et la rue de Locarno a été refaite, avec une piste bidirectionnelle.  
+Le reste de l'avenue de Beutre pourrait être labellisé en l'état, en utilisant les bandes existantes.
 
 #### Carrefour Alouette
 Projet en cours d'études.  
