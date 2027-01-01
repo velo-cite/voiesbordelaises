@@ -19,7 +19,7 @@ caption: capture d'écran du dossier de concertation (structure végétale)
 ::
 
 Une concertation a eu lieu pour la [place Stalingrad](https://participation.bordeaux-metropole.fr/processes/projet-6509).
-Les travaux devraient être lancés à l'été 2025. 
+Les travaux sont terminés depuis mars 2026 sur le tracé de la ligne 5.
 
 #### Avenue Thiers
 À l'étude 2021, une bande cyclable XXL devrait remplacer le couloir de bus, comme sur le cours du Maréchal Juin.
