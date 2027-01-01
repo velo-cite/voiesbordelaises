@@ -138,6 +138,17 @@ Particularité :
 - Accès au chemin de halage du bord de Garonne.  
 - Proximité des centres de traitement des déchets et de traitement des eaux du Clos de Hilde.  
 
+### Floirac
+#### Quai de la Souys
+::content-image
+---
+imageUrl: /reve/14/reve-14-quai-de-la-souys.jpg
+caption: ReVE 14 - la voie verte du quai de la Souys, refaite après la consolidation de la digue (avril 2026)
+credit: Vélo-Cité
+---
+::
+Le long de la Garonne, la voie verte a été refaite et améliorée au printemps 2026, après la consolidation de la digue.
+
 ### Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »
 Ce tronçon de 1km environ, sur la rue Louis Blériot, est terminé depuis décembre 2025.
 Tronçon en commun avec la :line-link{line=4}.
