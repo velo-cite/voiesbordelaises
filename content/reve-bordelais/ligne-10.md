@@ -43,6 +43,13 @@ Les études sont en cours sur le reste de l'avenue.
 ::banner{type="wip"}
 Les travaux sont en cours.
 ::
+::content-image
+---
+imageUrl: /reve/10/reve-10-place-raba-leon.jpg
+caption: ReVE 10 - nouvelle piste cyclable autour de la place Amélie Raba-Léon, pendant les travaux (décembre 2026)
+credit: Vélo-Cité
+---
+::
 Une piste cyclable est en cours de réalisation autour de la place, à l'extérieur de la chaussée, dans le cadre du Bus Express Pellegrin Malartic.
 
 ### Boulevard George Pompidou
