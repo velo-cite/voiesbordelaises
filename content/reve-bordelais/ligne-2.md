@@ -117,13 +117,6 @@ caption: ReVE 2 - travaux sur l'avenue de Broglie, vers la passerelle de l'A63 (
 credit: Vélo-Cité
 ---
 ::
-::content-image
----
-imageUrl: /reve/2/reve-2-avenue-de-broglie-2.jpg
-caption: ReVE 2 - travaux sur l'avenue de Broglie (mars 2025)
-credit: Vélo-Cité
----
-::
 
 #### Passerelle au-dessus de l'A63
 ::content-image
