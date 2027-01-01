@@ -23,7 +23,8 @@ Avenue d'Arès, le projet prévoit une piste cyclable séparée, sauf sur deux s
 
 ### Place Mondésir
 
-Concertation en cours pour la place Mondésir. L'objectif est de transformer ce lieu hostile en un espace à vivre.
+La place doit devenir un espace à vivre, avec un parc de 6 000 m² et 420 m de pistes cyclables.  
+La concertation s'est terminée en mai 2025. Les travaux sur les réseaux étaient annoncés à partir du second semestre 2026, ceux de voirie en 2028, pour une livraison en 2030.
 
 ::content-image
 ---
@@ -32,7 +33,7 @@ caption: Reve 11 - Place Mondésir (image extraite de la concertation).
 ---
 ::
 
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6602)
+[Présentation du projet](https://www.bordeaux.fr/reamenagement-de-la-place-mondesir)
 
 ### Avenue de la Marne
 Études en cours.
