@@ -25,11 +25,13 @@ Cette ligne de ReVE n'est étudiée que partiellement.
 ::
 
 ### Lormont
+#### Rue Pierre Mendès France et avenue de la Résistance
 ::banner{type="info"}
 Les études sont en cours pour la rue Pierre Mendès France et l'avenue de la Résistance. Pas d'information supplémentaire, pour le moment.
 ::
 
-L'avenue de Paris (franchissement du pont SNCF) devrait entrer en travaux en 2025.
+#### Avenue de Paris
+L'avenue de Paris (franchissement du pont SNCF) devait entrer en travaux en 2025.
 
 ### Bordeaux
 

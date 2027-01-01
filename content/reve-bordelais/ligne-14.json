@@ -837,6 +837,26 @@
                     [
                         -0.511814,
                         44.879855
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue de Paris",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-de-paris",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.511814,
+                        44.879855
                     ],
                     [
                         -0.513407,
@@ -862,10 +882,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Lormont",
+                "name": "Rue Pierre Mendès France et avenue de la Résistance",
                 "status": "under-study",
                 "type": "inconnu",
-                "link": "/reve-14#lormont",
+                "link": "/reve-14#rue-pierre-mendès-france-et-avenue-de-la-résistance",
                 "quality": "satisfactory"
             }
         },
