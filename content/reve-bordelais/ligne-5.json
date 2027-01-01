@@ -366,7 +366,8 @@
             "properties": {
                 "line": 5,
                 "name": "Nouvelle voie verte derrière la Polyclinique",
-                "status": "wip",
+                "status": "done",
+                "doneAt": "01/03/2026",
                 "type": "voie-verte",
                 "link": "/reve-5#polyclinique-bordeaux-rive-droite",
                 "quality": "satisfactory"

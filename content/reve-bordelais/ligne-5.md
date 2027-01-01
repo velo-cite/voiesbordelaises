@@ -38,10 +38,8 @@ Inauguré en novembre 2024, ce tronçon avec un arrêt de bus avancé permet de 
 Existant, la cote des 4 pavillons ne devrait pas être revue.  
 
 #### Polyclinique Bordeaux Rive Droite
-::banner{type="wip"}
-Les travaux ont été démarrés à l'été 2025.
-::
-Une voie verte est en cours de création afin de permettre la continuité cyclable le long de la polyclinique, sans en faire le tour, pour continuer sur l'avenue Carnot.
+Une voie verte a été créée le long de la polyclinique.
+Elle assure la continuité cyclable vers l'avenue Carnot, sans avoir à faire le tour de la polyclinique.
 
 #### Avenue Carnot - Avenue Kennedy
 Une concertation a eu lieu pour les [avenues Carnot et Kennedy](https://participation.bordeaux-metropole.fr/processes/projet-6095).
