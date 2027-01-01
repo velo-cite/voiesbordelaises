@@ -30,8 +30,8 @@ https://www.sudouest.fr/politique/urbanisme/gironde-l-avenue-de-soulac-est-en-ch
 ::content-image
 ---
 imageUrl: /reve/2/reve-2-cantinolle.jpg
-caption: ReVE 2 - la nouvelle voie verte à l'approche du giratoire de Cantinolle, pendant les travaux (octobre 2025)
-credit: Vélo-Cité
+caption: ReVE 2 - vue du projet de giratoire de Cantinolle
+credit: In Situa
 ---
 ::
 
