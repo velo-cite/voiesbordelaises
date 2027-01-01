@@ -35,7 +35,7 @@ caption: Photo de l'arrêt de bus avancé à Cenon (ReVE 5)
 Inauguré en novembre 2024, ce tronçon avec un arrêt de bus avancé permet de résoudre les conflits avec les piéton·nes accédant à la gare.
 
 #### Cote 4 pavillons
-Existant, la cote des 4 pavillons ne devrait pas être revue.  
+La piste de la côte des 4 pavillons a été construite en 2003. Elle ne sera pas refaite dans le cadre du ReVE.
 
 #### Polyclinique Bordeaux Rive Droite
 ::content-image

@@ -447,7 +447,8 @@
             "properties": {
                 "line": 5,
                 "name": "Cote des 4 pavillons",
-                "status": "under-study",
+                "status": "done",
+                "doneAt": "01/01/2003",
                 "type": "bidirectionnelle",
                 "link": "/reve-5#cote-4-pavillons",
                 "quality": "satisfactory"
