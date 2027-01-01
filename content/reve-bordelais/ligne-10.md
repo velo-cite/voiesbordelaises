@@ -48,4 +48,4 @@ caption: Reve 10 - Cours du Maréchal Juin.
 ::
 De larges bandes existent sur la rue Larminat et le cours du Maréchal Juin.
 Elles permettent aux véhicules de secours d'intervenir rapidement, sans être bloquée par la circulation motorisée.  
-L'axe a été labellisé ReVE en l'état.
+L'axe a été labellisé ReVE en l'état. La signalétique ReVE a été posée en décembre 2025.
