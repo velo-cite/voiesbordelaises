@@ -26,6 +26,13 @@ Les études sont en cours sur ce tronçon commun avec la :line-link{line=2}.
 ::banner{type="wip"}
 Les travaux sont en cours entre l'avenue Bon Air et l'avenue Pierre Mendès-France.
 ::
+::content-image
+---
+imageUrl: /reve/10/reve-10-avenue-mitterrand.jpg
+caption: ReVE 10 - la voie verte de l'avenue François Mitterrand en travaux, détourée autour d'un pin (novembre 2026)
+credit: Vélo-Cité
+---
+::
 Entre l'avenue Bon Air et l'avenue Pierre Mendès-France, la voie verte est rétrécie par endroits, autour des pins.
 
 Entre l'avenue Pierre Mendès-France et la rue de Beauséjour, l'enrobé a été refait. Une meilleure protection des bandes cyclables est à l'étude.
