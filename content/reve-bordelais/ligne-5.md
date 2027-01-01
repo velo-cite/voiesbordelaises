@@ -119,7 +119,7 @@ Un premier tronçon a été mis en place en 2022 sur l'avenue du Périgord.
 Une voie verte a été réalisée le long de l'avenue existante.
 
 #### Le Poteau d'Yvrac
-La voie verte de l'avenue du Périgord a été prolongée vers l'est en 2025.
+Ce tronçon n'est pas traité pour le moment.
 
 
 ## Fil d'actu

@@ -71,11 +71,10 @@
             "properties": {
                 "line": 5,
                 "name": "Le Poteau d'Yvrac",
-                "status": "done",
+                "status": "planned",
                 "type": "voie-verte",
                 "link": "/reve-5#le-poteau-dyvrac",
-                "quality": "satisfactory",
-                "doneAt": "06/05/2025"
+                "quality": "satisfactory"
             }
         },
         {
