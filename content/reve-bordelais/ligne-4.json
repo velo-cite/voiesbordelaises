@@ -158,7 +158,7 @@
             "properties": {
                 "line": 4,
                 "name": "Parkway 2",
-                "status": "wip",
+                "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#parkway",
                 "quality": "satisfactory",
@@ -191,7 +191,7 @@
             "properties": {
                 "line": 4,
                 "name": "Parkway 3",
-                "status": "wip",
+                "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#parkway",
                 "quality": "satisfactory"

@@ -33,19 +33,20 @@
                 "type": "LineString",
                 "coordinates": [
                     [
-                        -0.549467,
-                        44.856067
+                        -0.549531,
+                        44.856006
                     ],
                     [
-                        -0.553801,
-                        44.853747
+                        -0.553815,
+                        44.853772
                     ]
                 ]
             },
             "properties": {
                 "line": 13,
                 "name": "Boulevards 3",
-                "status": "wip",
+                "id": "reve-4-13-commun",
+                "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-13#les-tronçons",
                 "quality": "satisfactory"
@@ -61,8 +62,8 @@
                         44.860341
                     ],
                     [
-                        -0.549467,
-                        44.856067
+                        -0.549531,
+                        44.856006
                     ]
                 ]
             },
@@ -73,7 +74,6 @@
                 "type": "voie-verte",
                 "link": "/reve-13#les-tronçons",
                 "quality": "satisfactory",
-                "id": "reve-4-13-commun",
                 "doneAt": "16/03/2013"
             }
         },
@@ -190,8 +190,8 @@
                 "type": "LineString",
                 "coordinates": [
                     [
-                        -0.553801,
-                        44.853747
+                        -0.553815,
+                        44.853772
                     ],
                     [
                         -0.551977,

@@ -44,12 +44,10 @@ Une concertation a eu lieu pour un chantier entre le [Quai de Brazza et le Boule
 #### Parkway
 Une concertation concernant le [parc des Angéliques et le quai de Brazza](https://participation.bordeaux-metropole.fr/processes/projet-5045)
 jusqu'au giratoire de la souricière a eu lieu jusqu'en 2022.
-L'obectif est d'aménager le parc depuis le quai des Queyries en y intégrant le ReVE.
-Cette piste bidirectionnelle permettra de desservir Brazza.  
-Le parkway et la traversée sous le pont SNCF devraient être réalisés en 2027.
-::banner{type="wip"}
-Des travaux préparatoires sont en cours depuis le parc des Angéliques jusqu'au pont Chaban Delmas.
-::
+L'objectif était d'aménager le parc depuis le quai des Queyries en y intégrant le ReVE, avec une piste bidirectionnelle pour desservir Brazza.
+
+Le projet de parkway porté par l'ancienne municipalité, y compris le tronçon commun avec la ligne 13 jusqu'au pont Chaban-Delmas, a été [suspendu](https://www.sudouest.fr/gironde/bordeaux/bordeaux-le-parkway-de-la-rive-droite-toujours-sur-pause-il-y-a-moyen-de-faire-quelque-chose-d-aussi-ambitieux-mais-moins-cher-30316845.php).
+Une réflexion est en cours à la mairie de Bordeaux sur la suite à lui donner.
 
 #### Quai des Queyries
 La contre-allée, historiquement une zone de stationnement, a été libérée du stationnement automobile au profit des cyclistes.
