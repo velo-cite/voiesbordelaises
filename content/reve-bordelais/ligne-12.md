@@ -10,8 +10,8 @@ trafic:
 avancement: 
 ---
 
-::banner{type="unsecured"}
-Cette ligne de ReVE devrait être étudiée en 2025.
+::banner{type="info"}
+Les études sont en cours sur une partie de cette ligne. Plusieurs tronçons sont déjà réalisés.
 ::
 
 ## Les tronçons (d'Ouest en Est)
