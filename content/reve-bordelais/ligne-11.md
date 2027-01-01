@@ -36,7 +36,16 @@ caption: Reve 11 - Place Mondésir (image extraite de la concertation).
 [Présentation du projet](https://www.bordeaux.fr/reamenagement-de-la-place-mondesir)
 
 ### Avenue de la Marne
-Études en cours.
+Le ReVE y est à l'étude. L'avenue dispose surtout de bandes cyclables.
+
+### Quatre Chemins
+Ce secteur de l'avenue de la Marne a été réaménagé en 2025. Une piste cyclable est disponible dans un sens, une alternance de pistes et de couloir de bus partagé dans l'autre.
+
+### Avenue du Docteur Schweitzer
+L'avenue a été transformée en vélorue en 2026.
+
+### Avenue Kennedy
+Une piste cyclable prolonge l'aménagement réalisé depuis l'aéroport.
 
 ### Aéroport
 
