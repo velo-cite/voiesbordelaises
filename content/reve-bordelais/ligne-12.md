@@ -42,10 +42,10 @@ Le tracé a été modifié sur la rive droite, début 2025.
 #### Rue de Carbon Blanc
 Les études sont en cours.
 
-#### Avenue de l’Europe
+#### Avenue de l'Europe
 Les aménagements ont été réalisés.
 
-#### Ambarès : rue du Président Coty
+#### Ambarès, rue du Président Coty
 Étude en cours sur la rue du Président Coty
 
 #### Abords de la gare d’Ambarès Lagrave
