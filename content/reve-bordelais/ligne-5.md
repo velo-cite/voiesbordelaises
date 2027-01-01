@@ -100,6 +100,13 @@ En attendant ces travaux, une amélioration de l'existant est en cours d'étude.
 ### Artigues-près-Bordeaux
 
 #### Échangeur 26
+::content-image
+---
+imageUrl: /reve/5/reve-5-echangeur-26.jpg
+caption: ReVE 5 - la voie verte de l'échangeur 26, à Artigues-près-Bordeaux (janvier 2026)
+credit: Vélotaffeurs Tressois
+---
+::
 La voie verte entre le giratoire de l'avenue de l'Église Romane et l'échangeur 26 de la rocade a rouvert en janvier 2026.  
 Elle a été élargie, avec un nouvel enrobé et un éclairage. Elle est désormais à double sens.
 
