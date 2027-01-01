@@ -27,13 +27,10 @@ https://www.sudouest.fr/politique/urbanisme/gironde-l-avenue-de-soulac-est-en-ch
 ### Eysines
 
 #### Cantinolle
-::banner{type="wip"}
-Les travaux sont en cours. Le giratoire est d'ores et déjà utilisable à vélo.
-::
-La très dangereuse intersection de Cantinolle va être entièrement reconfigurée à partir de mars 2025.
-Elle sera transformée en giratoire "à la hollandaise".
-Deux voies vertes feront le tour du giratoire.
-Les cyclistes ne devraient être prioritaires que sur le côté est du rond-point.
+Autrefois très dangereuse, l'intersection de Cantinolle a été transformée en giratoire "à la hollandaise". Il est en service depuis mars 2026.  
+Deux voies vertes font le tour du giratoire.  
+Avec l'avenue de Soulac, aménagée au même moment, la ligne 2 est désormais circulable dans ce secteur.
+
 https://www.sudouest.fr/gironde/eysines/gironde-des-travaux-vont-transformer-le-carrefour-de-cantinolle-en-giratoire-entre-eysines-le-haillan-et-le-taillan-22221743.php
 
 #### Connexion Cantinolle Route de Lacanau
