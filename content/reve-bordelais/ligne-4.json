@@ -254,6 +254,27 @@
                     [
                         -0.560367,
                         44.839986
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 4,
+                "name": "Place Stalingrad (quai Deschamps)",
+                "status": "done",
+                "doneAt": "22/06/2026",
+                "type": "bidirectionnelle",
+                "link": "/reve-4#place-stalingrad",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.560367,
+                        44.839986
                     ],
                     [
                         -0.562041,
@@ -263,9 +284,8 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Place Stalingrad",
-                "status": "done",
-                "doneAt": "22/06/2026",
+                "name": "Place Stalingrad (quai des Queyries)",
+                "status": "wip",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#place-stalingrad",
                 "quality": "satisfactory"
