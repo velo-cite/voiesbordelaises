@@ -47,4 +47,5 @@ Cependant, un court tronçon ne dispose d'aucun aménagement, malgré une refect
 
 ### Boulevard Joliot-Curie
 
-Étudié avec la :line-link{line=6}, le boulevard Joliot-Curie sera revu avec l'intégration d'une piste cyclable bidirectionnelle.
+Étudié avec la :line-link{line=6}, le boulevard Joliot-Curie sera revu avec l'intégration d'une piste cyclable bidirectionnelle.  
+Les travaux suivront ceux du boulevard de l'Entre-deux-Mers, commencés en juin 2026.
