@@ -147,7 +147,8 @@ caption: ReVE 14 - la voie verte du quai de la Souys, refaite après la consolid
 credit: Vélo-Cité
 ---
 ::
-Le long de la Garonne, la voie verte a été refaite et améliorée au printemps 2026, après la consolidation de la digue.
+La voie verte qui longe la Garonne, entre le pont François Mitterrand et la rue Jules Guesde, est terminée.  
+Une partie a été refaite et améliorée au printemps 2026, après la consolidation de la digue.
 
 ### Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »
 Ce tronçon de 1km environ, sur la rue Louis Blériot, est terminé depuis décembre 2025.

@@ -493,51 +493,6 @@
                     [
                         -0.529479,
                         44.817129
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 14,
-                "name": "Quai de la Souys sud",
-                "status": "planned",
-                "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        -0.529479,
-                        44.817129
-                    ],
-                    [
-                        -0.531724,
-                        44.820537
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 14,
-                "name": "Quai de la Souys (digue)",
-                "status": "done",
-                "type": "voie-verte",
-                "link": "/reve-14#quai-de-la-souys",
-                "quality": "satisfactory",
-                "doneAt": "01/03/2026"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        -0.531724,
-                        44.820537
                     ],
                     [
                         -0.533094,
@@ -551,11 +506,12 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Quai de la Souys nord",
-                "status": "planned",
-                "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
-                "quality": "satisfactory"
+                "name": "Quai de la Souys",
+                "status": "done",
+                "type": "voie-verte",
+                "link": "/reve-14#quai-de-la-souys",
+                "quality": "satisfactory",
+                "doneAt": "01/03/2026"
             }
         },
         {
