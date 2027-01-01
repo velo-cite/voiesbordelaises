@@ -737,7 +737,7 @@
                 "name": "Centre-ville de Saint-Médard",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-1#saint-médard-en-jalles",
+                "link": "/reve-1#centre-ville-de-saint-médard",
                 "quality": "satisfactory"
             }
         },
@@ -769,7 +769,7 @@
                 "name": "Traversée de la Jalles",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-1#saint-médard-en-jalles",
+                "link": "/reve-1#traversée-de-la-jalles",
                 "quality": "unsatisfactory"
             }
         },
