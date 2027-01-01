@@ -27,6 +27,14 @@ https://www.sudouest.fr/politique/urbanisme/gironde-l-avenue-de-soulac-est-en-ch
 ### Eysines
 
 #### Cantinolle
+::content-image
+---
+imageUrl: /reve/2/reve-2-cantinolle.jpg
+caption: ReVE 2 - la nouvelle voie verte à l'approche du giratoire de Cantinolle, pendant les travaux (octobre 2025)
+credit: Vélo-Cité
+---
+::
+
 Autrefois très dangereuse, l'intersection de Cantinolle a été transformée en giratoire "à la hollandaise". Il est en service depuis mars 2026.  
 Deux voies vertes font le tour du giratoire.  
 Avec l'avenue de Soulac, aménagée au même moment, la ligne 2 est désormais circulable dans ce secteur.
