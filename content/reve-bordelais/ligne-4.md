@@ -108,10 +108,8 @@ Longueur de 350 mètres environ sur la rue Louis Blériot, du giratoire du Clos 
 
 Particularité du tronçon : il longe les centres de traitement des déchets et traitement des eaux usées du Clos de Hilde.
 
-#### Rue Gustave Eiffel
-Débutant au niveau de la rue Louis Blériot et contournant le centre commercial jusqu’à l’entrée de la zone commerciale de Villenave d’Ornon (enseigne Boulanger), 
-la rue Gustave Eiffel est en travaux.
-Une piste cyclable bidirectionnelle est en création à l’arrière du centre commercial «&nbsp;Rives d’Arcin », puis une voie verte de 4 à 6 mètres de large.
+#### Rue Louis Blériot (centre commercial)
+Une piste cyclable bidirectionnelle a été créée à l’arrière du centre commercial «&nbsp;Rives d’Arcin », jusqu'à la rue Lino Ventura.
 
 Particularité de ce tronçon : il longe le centre et la galerie commerciale « Rives d’Arcin » avec restaurant, chemin paysagé en bord de Garonne, aire de jeux enfants, port de plaisance.
 

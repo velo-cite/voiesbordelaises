@@ -488,10 +488,10 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Rue Gustave Eiffel",
+                "name": "Rue Louis Blériot (centre commercial)",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#rue-gustave-eiffel",
+                "link": "/reve-4#rue-louis-blériot-centre-commercial",
                 "quality": "satisfactory",
                 "doneAt": "01/12/2025"
             }
