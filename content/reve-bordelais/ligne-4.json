@@ -1129,7 +1129,8 @@
                 "type": "bidirectionnelle",
                 "link": "/reve-4#avenue-simone-veil",
                 "quality": "satisfactory",
-                "status": "wip"
+                "status": "done",
+                "doneAt": "01/08/2026"
             }
         }
     ]

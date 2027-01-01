@@ -128,11 +128,8 @@ Particularité de ce tronçon : il est la continuité du centre commercial Carre
 Point de vigilance : la piste cyclable croisera 11 sorties de voitures sur ce tronçon, potentiellement zones de conflits.
 
 #### Avenue Simone Veil
-::banner{type="wip"}
-Les travaux sont en cours.
-::
-L'avenue Simone Veil est en cours d'aménagement dans le cadre du nouveau quartier de Villenave d'Ornon.
-Le ReVE devrait emprunter cet axe pour contourner l'avenue du 7ᵉ art, actuellement en travaux pour plusieurs années.
+L'avenue Simone Veil a été aménagée dans le cadre du nouveau quartier de Villenave d'Ornon.
+Le ReVE emprunte cet axe, bien indiqué, pour contourner l'avenue du 7ᵉ art, actuellement en travaux pour plusieurs années.
 
 #### Avenue Mirieux de Labarre
 La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieux de Labarre.  
