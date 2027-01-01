@@ -71,10 +71,11 @@
             "properties": {
                 "line": 5,
                 "name": "Le Poteau d'Yvrac",
-                "status": "planned",
+                "status": "done",
                 "type": "voie-verte",
-                "link": "/reve-5#artigues-près-bordeaux",
-                "quality": "satisfactory"
+                "link": "/reve-5#le-poteau-dyvrac",
+                "quality": "satisfactory",
+                "doneAt": "06/05/2025"
             }
         },
         {
@@ -166,7 +167,7 @@
                 "name": "Artigues-Près-Bordeaux",
                 "status": "under-study",
                 "type": "voie-verte",
-                "link": "/reve-5#artigues-près-bordeaux",
+                "link": "/reve-5#avenue-de-la-prairie",
                 "quality": "satisfactory"
             }
         },

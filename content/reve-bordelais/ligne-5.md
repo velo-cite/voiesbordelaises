@@ -110,11 +110,16 @@ credit: Vélotaffeurs Tressois
 La voie verte entre le giratoire de l'avenue de l'Église Romane et l'échangeur 26 de la rocade a rouvert en janvier 2026.  
 Elle a été élargie, avec un nouvel enrobé et un éclairage. Elle est désormais à double sens.
 
+#### Avenue de la Prairie
+Le ReVE est à l'étude sur l'avenue de la Prairie et sur le reste de l'avenue du Périgord.  
+Des voies vertes devraient être réalisées sur ces 1,3 km.
+
 #### Avenue du Périgord
 Un premier tronçon a été mis en place en 2022 sur l'avenue du Périgord.  
-Une voie verte a été réalisée le long de l'avenue existante.  
-Le ReVE est actuellement à l'étude pour le reste de la ville.  
-Des voies vertes devraient être réalisées sur les 1,3 km restants.
+Une voie verte a été réalisée le long de l'avenue existante.
+
+#### Le Poteau d'Yvrac
+La voie verte de l'avenue du Périgord a été prolongée vers l'est en 2025.
 
 
 ## Fil d'actu
