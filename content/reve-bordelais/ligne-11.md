@@ -10,10 +10,10 @@ distance: 20700
 ## Les tronçons
 
 ### Rue Judaïque et avenue de la république
-La rue Judaïque étant trop étroite pour faire passer le ReVE dans les 2 sens, la métropole a décidé de séparer les sens entrant et sortant.
-Le sens entrant sera décalé sur la rue George Bonnac.
-La concertation est en cours.
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
+Le ReVE sera séparé par sens : les cyclistes sortant de Bordeaux passeront par la rue Judaïque et l'avenue de la République, ceux entrant dans Bordeaux par l'avenue d'Arès et la rue Georges Bonnac.  
+La concertation s'est terminée le 12 novembre 2024. D'après son bilan, les vélos resteront dans le couloir de bus entre la place Dutertre et les boulevards, et l'avenue de la République restera en l'état.
+
+[Concertation (terminée) et bilan](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
 
 ### Rue George Bonnac et avenue d'Arès
 Concertation en cours pour les rues Georges Bonnac, Judaïque et les avenues de la République et d'Arès
