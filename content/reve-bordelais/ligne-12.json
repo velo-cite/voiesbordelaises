@@ -637,7 +637,7 @@
                 "name": "Rue de Carbon-Blanc",
                 "status": "under-study",
                 "type": "voie-verte",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#rue-de-carbon-blanc",
                 "quality": "satisfactory"
             }
         },
@@ -838,7 +838,7 @@
                 "name": "Pont d'Aquitaine ReVE 12",
                 "status": "done",
                 "type": "bilaterale",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#pont-daquitaine",
                 "quality": "satisfactory",
                 "id": "reve-12-14-commun",
                 "doneAt": "06/05/1967"
@@ -1167,7 +1167,7 @@
                 "name": "Avenue de l'Europe",
                 "status": "done",
                 "type": "voie-verte",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#avenue-de-leurope",
                 "quality": "satisfactory",
                 "doneAt": "01/12/2024"
             }
@@ -1200,7 +1200,7 @@
                 "name": "Rue du Président Coty",
                 "status": "under-study",
                 "type": "voie-verte",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#ambarès-rue-du-président-coty",
                 "quality": "satisfactory"
             }
         },
