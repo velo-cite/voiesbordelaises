@@ -99,11 +99,15 @@ En attendant ces travaux, une amélioration de l'existant est en cours d'étude.
 
 ### Artigues-près-Bordeaux
 
+#### Échangeur 26
+La voie verte entre le nord de l'avenue de l'Église Romane et l'échangeur 26 de la rocade a rouvert en janvier 2026.  
+Elle a été élargie, avec un nouvel enrobé et un éclairage. Elle est désormais à double sens.
+
 #### Avenue du Périgord
 Un premier tronçon a été mis en place en 2022 sur l'avenue du Périgord.  
 Une voie verte a été réalisée le long de l'avenue existante.  
 Le ReVE est actuellement à l'étude pour le reste de la ville.  
-Des voies vertes devraient être réalisées sur les 2km restants.
+Des voies vertes devraient être réalisées sur les 1,5 km restants.
 
 
 ## Fil d'actu

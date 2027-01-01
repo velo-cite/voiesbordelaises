@@ -166,10 +166,6 @@
                     [
                         -0.499535,
                         44.868781
-                    ],
-                    [
-                        -0.503139,
-                        44.868584
                     ]
                 ]
             },
@@ -180,6 +176,31 @@
                 "type": "voie-verte",
                 "link": "/reve-5#artigues-près-bordeaux",
                 "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.499535,
+                        44.868781
+                    ],
+                    [
+                        -0.503139,
+                        44.868584
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 5,
+                "name": "Voie verte de l'échangeur 26",
+                "status": "done",
+                "type": "voie-verte",
+                "link": "/reve-5#échangeur-26",
+                "quality": "satisfactory",
+                "doneAt": "23/01/2026"
             }
         },
         {
