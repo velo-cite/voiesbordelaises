@@ -83,7 +83,7 @@ credit: Vélo-Cité
 ---
 ::
 Le pont Simone Veil est livré. Il intègre une piste bidirectionnelle sur sa partie nord.
-Celle-ci n'est séparée de la voie de bus que par de la peinture.
+Celle-ci n'est séparée de la voie de bus que par de la peinture, devenue rugueuse en mai 2025.
 
 ### Bègles
 
