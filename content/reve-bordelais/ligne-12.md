@@ -20,6 +20,13 @@ Cette ligne de ReVE devrait être étudiée en 2025.
 Les études sont en cours pour améliorer la piste de Lacanau et la piste qui longe la rocade.
 L'existant étant de qualité, les études et travaux se concentreront sur des points clés, notamment sur les intersections et les priorités.
 
+::content-image
+---
+imageUrl: /reve/12/reve-12-bruges-rocade.jpg
+caption: ReVE 12 - la piste Bordeaux-Lacanau réaménagée le long de la rocade, à Bruges (novembre 2026)
+credit: Vélo-Cité
+---
+::
 À Bruges, la piste qui longe la rocade a été réaménagée en octobre 2026, entre le giratoire des 4 Ponts et la zone de fret ([en savoir plus sur les travaux, Bordeaux Métropole](https://sedeplacer.bordeaux-metropole.fr/actualites/travaux-sur-piste-cyclable-bordeaux-lacanau-a-bruges)).
 
 ### Pont d'Aquitaine
