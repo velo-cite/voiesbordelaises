@@ -132,7 +132,7 @@ Le ReVE emprunte cet axe, bien indiqué, pour contourner l'avenue du 7ᵉ art, a
 #### Avenue Mirieux de Labarre
 La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieux de Labarre.  
 Elle a une largeur variable de 2,5 mètres à 3 mètres.
-Si le tronçon commence au giratoire au sud de Lidl, il est possible que le ReVE tourne par l'avenue Simone Veil pour éviter les travaux de l'avenue du 7ᵉ art et les dangereux giratoires.
+Le ReVE rejoint cette avenue par l'avenue Simone Veil, pour éviter les travaux de l'avenue du 7ᵉ art et les dangereux giratoires.
 
 Particularité de ce tronçon : à partir du giratoire de l’entrée du Golf, on peut bifurquer vers le bourg ou le centre de Villenave (quartier pont de la Maye et mairie).
 
