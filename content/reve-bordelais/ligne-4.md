@@ -22,7 +22,7 @@ credit: Service Modes Actifs - Bordeaux Métropole
 ---
 ::
 
-Ce tronçon historiquement très dangereux a été terminé en novembre 2025.
+Ce tronçon historiquement très dangereux a été terminé en novembre 2025 et inauguré le 15 janvier 2026.
 Retrouvez la concertation du [quai Français](https://participation.bordeaux-metropole.fr/processes/projet-5819).
 
 ### Lormont
@@ -150,3 +150,4 @@ Une station atelier ALTEO fix'air sera installée sur la place de Courréjean.
 - 23 juin 2023 : Ouverture de la concertation pour un projet entre le [Quai de Brazza et le Boulevard André Ricard Nord](https://participation.bordeaux-metropole.fr/processes/projet-6079)
 - 10 janvier 2024 : Ouverture de la concertation pour la [place Stalingrad](https://participation.bordeaux-metropole.fr/processes/projet-6509)
 - 16 octobre 2024 : Lancement des travaux sur le quai Français entre le giratoire Côte de la Garonne et le giratoire Puy Pla
+- 15 janvier 2026 : Inauguration du quai Français à Bassens
