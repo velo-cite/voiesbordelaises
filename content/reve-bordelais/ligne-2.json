@@ -278,10 +278,11 @@
             "properties": {
                 "line": 2,
                 "name": "Allée Charles Darwin",
-                "status": "wip",
+                "status": "done",
                 "type": "voie-verte",
-                "link": "/reve-2#parc-de-bourgailh",
-                "quality": "satisfactory"
+                "link": "/reve-2#allée-charles-darwin",
+                "quality": "satisfactory",
+                "doneAt": "01/02/2026"
             }
         },
         {

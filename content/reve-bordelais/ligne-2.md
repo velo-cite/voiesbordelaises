@@ -63,12 +63,23 @@ La piste existante de l'avenue Roland Garros sera labellisée en l’état, apr�
 
 ### Pessac
 
+#### Allée Charles Darwin
+::content-image
+---
+imageUrl: /reve/2/reve-2-allee-darwin.jpg
+caption: ReVE 2 - la voie verte de l'allée Charles Darwin
+credit: Vélo-Cité
+---
+::
+
+La voie verte de l'allée Darwin, à la limite de Mérignac et de Pessac, est ouverte depuis février 2026.  
+Large de 3,40 à 4m, elle est séparée de la chaussée par des barrières en bois et de la végétation.  
+Elle relie l'avenue François Mitterrand au parc de Bourgailh.
+
 #### Parc de Bourgailh
 Ce tronçon de 1000m est une voie verte en béton de 4m de large. Il longe la ligne haute tension et permet de relier la sortie 10 de la rocade à Pessac Alouette.
-Étant pour le moment isolé, il ne dispose pas de la signalétique ReVE.
 
-L'allée Darwin est en cours de travaux.
-Ce sera une voie verte de 3,40 à 4m de large séparée de la chaussée par des barrières en bois et de la végétation.
+Avec l'ouverture de l'allée Darwin, il n'est plus isolé : la signalétique ReVE est en place sur 2km, de l'avenue François Mitterrand à l'avenue de Beutre.
 
 #### Rue des Frères Rouyère
 Ce tronçon sera labellisé en l'état, en utilisant la piste bidirectionnelle existante.
