@@ -39,6 +39,10 @@ Début des travaux prévus pour 2028.
 #### Quai Brazza - Boulevard André Ricard
 Une concertation a eu lieu pour un chantier entre le [Quai de Brazza et le Boulevard André Ricard Nord (Bordeaux, Cenon et Lormont)](https://participation.bordeaux-metropole.fr/processes/projet-6079)
 
+#### Chemin de Lissandre
+Le ReVE y est à l'étude.  
+Une piste existe déjà, on ne sait pas encore si elle sera revue.
+
 ### Bordeaux
 
 #### Parkway

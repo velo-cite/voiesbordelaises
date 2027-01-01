@@ -96,7 +96,7 @@
                 "name": "Cenon",
                 "status": "under-study",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#cenon",
+                "link": "/reve-4#chemin-de-lissandre",
                 "quality": "satisfactory"
             }
         },
@@ -582,7 +582,7 @@
                 "name": "Entre giratoire Côte de la Garonne et le giratoire Puy Pla",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#bassens",
+                "link": "/reve-4#quai-français",
                 "quality": "satisfactory",
                 "doneAt": "01/11/2025"
             }
