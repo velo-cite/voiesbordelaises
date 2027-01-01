@@ -15,9 +15,11 @@ La concertation s'est terminée le 12 novembre 2024. D'après son bilan, les vé
 
 [Concertation (terminée) et bilan](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
 
-### Rue George Bonnac et avenue d'Arès
-Concertation en cours pour les rues Georges Bonnac, Judaïque et les avenues de la République et d'Arès
-[Lien de la concertation](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
+### Rue Georges Bonnac et avenue d'Arès
+La concertation s'est terminée le 12 novembre 2024.  
+Avenue d'Arès, le projet prévoit une piste cyclable séparée, sauf sur deux sections où les vélos partageront le couloir de bus. Rue Georges Bonnac, les études se poursuivent pour définir l'aménagement.
+
+[Concertation (terminée) et bilan](https://participation.bordeaux-metropole.fr/processes/projet-6859?locale=fr)
 
 ### Place Mondésir
 
@@ -66,4 +68,4 @@ La concertation est terminée. Les travaux sont annoncés à partir de 2027.
 - 29 avril 2023 : Inauguration de la section du ReVE au niveau de l'aéroport.
 - 12 mars 2024 : Ouverture de la concertation pour la place Mondésir
 - 20 mars 2024 : Ouverture de la concertation pour les avenues du colonel Bourgoin et du 18 juin 1940 sur les communes de Martignas-sur-Jalle et Mérignac
-- 20 mars 2024 : Ouverture de la concertation pour les rues George Bonnac, Judaïque et les avenues de la République et d'Arès
+- 20 mars 2024 : Ouverture de la concertation pour les rues Georges Bonnac, Judaïque et les avenues de la République et d'Arès
