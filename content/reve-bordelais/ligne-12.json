@@ -892,7 +892,7 @@
                 "name": "Pont routier de Cubzac",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#pont-de-cubzac",
                 "quality": "satisfactory",
                 "doneAt": "01/01/2017"
             }
@@ -917,7 +917,7 @@
                 "name": "Pont de Mirepont ReVE 12",
                 "status": "wip",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#pont-de-mirepont",
                 "quality": "satisfactory",
                 "id": "commun-pont-de-mirepont-12-14"
             }
@@ -1002,7 +1002,7 @@
                 "name": "Parc Favols ",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#parc-favols",
                 "quality": "satisfactory",
                 "doneAt": "01/01/2008"
             }
@@ -1075,7 +1075,7 @@
                 "name": "Rue Racine",
                 "status": "under-study",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#rue-racine",
                 "quality": "satisfactory"
             }
         },
@@ -1135,7 +1135,7 @@
                 "name": "Avenue La Fontaine",
                 "status": "planned",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#avenue-jean-de-la-fontaine",
                 "quality": "satisfactory"
             }
         },
@@ -1308,7 +1308,7 @@
                 "name": "Lormont Bassens Carbon-Blanc",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#de-lormont-à-carbon-blanc",
                 "quality": "satisfactory",
                 "doneAt": "01/01/2015"
             }
@@ -1365,7 +1365,7 @@
                 "name": "Route de Carbon-Blanc",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#route-de-carbon-blanc-et-avenue-de-la-résistance",
                 "quality": "satisfactory",
                 "id": "route-de-carbon-blanc"
             }
@@ -1398,7 +1398,7 @@
                 "name": "Traversée Avenue de la Résisitance",
                 "status": "planned",
                 "type": "bidirectionnelle",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#route-de-carbon-blanc-et-avenue-de-la-résistance",
                 "quality": "satisfactory"
             }
         },
@@ -1502,7 +1502,7 @@
                 "name": "Projet FAB",
                 "status": "planned",
                 "type": "voie-verte",
-                "link": "/reve-12#les-tronçons-douest-en-est",
+                "link": "/reve-12#abords-de-la-gare-dambarès-lagrave",
                 "quality": "satisfactory"
             }
         },
