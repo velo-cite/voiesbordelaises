@@ -47,13 +47,35 @@ Une piste cyclable bidirectionnelle a été améliorée dans le cadre du PRU des
 
 ### Bruges
 
-### Eysines 
+#### De la rue Jean Claudeville à la rue Pascal Triat
+Des pistes cyclables et des voies vertes existent déjà sur une grande partie de ce parcours de 3,6 km, notamment le long de l'allée du Brion et de l'allée des Bouléouts.  
+Elles n'ont pas encore été reprises dans le cadre du ReVE.
+
+### Eysines
+
+#### Avenue de l'Hippodrome
+L'avenue, partagée entre Le Bouscat et Eysines, dispose surtout de bandes cyclables.
 
 ### Mérignac
+
+#### Avenue de la Libération
+::banner{type="info"}
+Les études sont en cours pour l'avenue de la Libération.
+::
+
+#### Rue du Liveau et rue du Jard
+Ces rues disposent surtout de bandes cyclables.
+
+#### Avenue Pierre Mendès-France
+Une piste cyclable existe déjà sur la quasi-totalité de l'avenue (3 km).  
+Elle n'a pas encore été reprise dans le cadre du ReVE.
 
 #### Grand Louis
 #### Capeyron
 ### Pessac
+
+#### Avenue Roger Cohé et avenue Jean Jaurès
+Des bandes cyclables existent sur une partie de ce parcours.
 
 #### Avenue Pierre Corneille
 ::content-image

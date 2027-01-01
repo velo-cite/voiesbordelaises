@@ -1495,6 +1495,26 @@
                     [
                         -0.622278,
                         44.876681
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "De la rue Jean Claudeville à la rue Pascal Triat",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#de-la-rue-jean-claudeville-à-la-rue-pascal-triat",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.622278,
+                        44.876681
                     ],
                     [
                         -0.62489,
@@ -1571,6 +1591,26 @@
                     [
                         -0.642443,
                         44.861033
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue de l'Hippodrome",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-de-lhippodrome",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.642443,
+                        44.861033
                     ],
                     [
                         -0.643178,
@@ -1600,6 +1640,26 @@
                         -0.644889,
                         44.851465
                     ],
+                    [
+                        -0.644658,
+                        44.851089
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue de la Libération",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-de-la-libération",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
                     [
                         -0.644658,
                         44.851089
@@ -1672,6 +1732,26 @@
                         -0.639288,
                         44.842489
                     ],
+                    [
+                        -0.639803,
+                        44.840283
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue du Liveau et rue du Jard",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#rue-du-liveau-et-rue-du-jard",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
                     [
                         -0.639803,
                         44.840283
@@ -1749,6 +1829,30 @@
                         44.814674
                     ],
                     [
+                        -0.635134,
+                        44.814091
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Avenue Pierre Mendès-France",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#avenue-pierre-mendès-france",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.635134,
+                        44.814091
+                    ],
+                    [
                         -0.635356,
                         44.813749
                     ],
@@ -1784,10 +1888,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Périphérique Ouest",
+                "name": "Avenue Roger Cohé et avenue Jean Jaurès",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#avenue-roger-cohé-et-avenue-jean-jaurès",
                 "quality": "satisfactory"
             }
         }
