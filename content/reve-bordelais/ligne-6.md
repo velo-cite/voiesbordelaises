@@ -24,9 +24,9 @@ Un cédez-le-passage est mis en place pour traverser la suite de l'intersection 
 Un premier tronçon, dans la continuité du pont St Jean a été livré par Euratlantique en juillet 2024.
 La transition entre couloir de bus et la piste cyclable est difficilement compréhensible lors de son premier passage à vélo.
 
-### Boulevard Jolie-Curie
+### Boulevard Joliot-Curie
 
-Étudié avec la :line-link{line=13}, le boulevard Jolie-Curie sera revu avec l'intégration d'une piste cyclable bidirectionnelle.
+Étudié avec la :line-link{line=13}, le boulevard Joliot-Curie sera revu avec l'intégration d'une piste cyclable bidirectionnelle.
 
 ### Boulevard Entre Deux Mers
 Ce tronçon historiquement très routier, en connexion directe avec la rocade devrait être considérablement amélioré avec 
