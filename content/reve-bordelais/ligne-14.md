@@ -140,6 +140,14 @@ Particularités du tronçon
 2. Proximité de l’hôpital militaire de Piquet : le tracé longe le sud du site, actuellement en cours de réaménagement.
 
 ### Bègles 
+#### De la rue Albert Thomas à la rue Durcy
+Une piste cyclable existe déjà le long de l'avenue Lénine et de la rue Durcy.  
+La rue Albert Thomas ne dispose presque d'aucun aménagement cyclable.
+
+#### De la rue Durcy au giratoire du Clos de Hilde
+Le tracé entre la rue Durcy et le pont François Mitterrand n'était pas encore arrêté en 2024.  
+Celui affiché sur la carte peut donc évoluer.
+
 #### Pont François Mitterrand
 ::banner{type="wip"}
 Les travaux sont en cours.

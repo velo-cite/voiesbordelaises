@@ -361,6 +361,26 @@
                     [
                         -0.545252,
                         44.799192
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "De la rue Albert Thomas à la rue Durcy",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#de-la-rue-albert-thomas-à-la-rue-durcy",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.545252,
+                        44.799192
                     ],
                     [
                         -0.545359,
@@ -422,10 +442,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Bègles",
+                "name": "De la rue Durcy au giratoire du Clos de Hilde",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#de-la-rue-durcy-au-giratoire-du-clos-de-hilde",
                 "quality": "satisfactory"
             }
         },
