@@ -26,8 +26,10 @@ Les études sont en cours sur ce tronçon commun avec la :line-link{line=2}.
 Les études sont en cours.
 
 ### Boulevard George Pompidou
-Ce tronçon est en cours d'étude dans le cadre du Bus Express Pellegrin Malartic.
-Des pistes bilatérales devraient voir le jour.
+::banner{type="wip"}
+Les travaux sont en cours.
+::
+Des pistes bilatérales sont en cours de réalisation, dans le cadre du Bus Express Pellegrin Malartic.
 
 ### Rue Larminat et Cours Juin
 ::content-image
