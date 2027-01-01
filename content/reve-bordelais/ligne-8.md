@@ -37,7 +37,7 @@ Elle relie presque le campus à la :line-link{line=9} en passant par la future h
 
 ### Bus Express Pellegrin - Malartic
 Une partie du ReVE 8 partage son itinéraire avec le Bus Express Pellegrin-Malartic.
-Les études du ReVE sur ce tronçon sont d'ailleurs réalisées dans le cadre du BEx.
+Les études du ReVE sur ce tronçon, réalisées dans le cadre du BEx, sont terminées. Les travaux se dérouleront d'ici 2028.
 
 ### Vélorue Dandicolle
 
