@@ -56,12 +56,11 @@ Les piéton·nes en ont profité pour récupérer un usage exclusif de la voie v
 La piste cyclable a été inaugurée le 15 juin 2024, lors de la grande convergence (Fête du vélo).
 
 #### Place Stalingrad
-::banner{type="wip"}
-Les travaux de la place ont commencé.
-::
+Les travaux de la place sont terminés. La piste côté quai Deschamps est ouverte depuis le 22 juin 2026.
+
 Une concertation a eu lieu pour la [place Stalingrad](https://participation.bordeaux-metropole.fr/processes/projet-6509).  
-Des pistes unidirectionnelles de 2.5m vont être créées pour rejoindre l'avenue Thiers.  
-Une piste bidirectionnelle connectera le quai des Queyries au quai Deschamps.
+Le projet prévoyait des pistes unidirectionnelles de 2.5m pour rejoindre l'avenue Thiers.  
+Une piste bidirectionnelle connecte le quai des Queyries au quai Deschamps.
 ::content-image
 ---
 imageUrl: /reve/4/reve-4-place-stalingrad.png

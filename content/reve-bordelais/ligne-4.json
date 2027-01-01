@@ -264,7 +264,8 @@
             "properties": {
                 "line": 4,
                 "name": "Place Stalingrad",
-                "status": "wip",
+                "status": "done",
+                "doneAt": "22/06/2026",
                 "type": "bidirectionnelle",
                 "link": "/reve-4#place-stalingrad",
                 "quality": "satisfactory"
