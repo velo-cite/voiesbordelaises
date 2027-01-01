@@ -249,6 +249,30 @@
                         44.892105
                     ],
                     [
+                        -0.616784,
+                        44.892129
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 12,
+                "name": "3",
+                "status": "under-study",
+                "type": "bidirectionnelle",
+                "link": "/reve-12#les-tronçons-douest-en-est",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.616784,
+                        44.892129
+                    ],
+                    [
                         -0.616618,
                         44.892151
                     ],
@@ -295,6 +319,31 @@
                     [
                         -0.606759,
                         44.889916
+                    ],
+                    [
+                        -0.606271,
+                        44.889888
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 12,
+                "name": "Bruges (giratoire des 4 Ponts - zone de fret)",
+                "status": "done",
+                "doneAt": "23/10/2026",
+                "type": "bidirectionnelle",
+                "link": "/reve-12#les-tronçons-douest-en-est",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.606271,
+                        44.889888
                     ],
                     [
                         -0.603744,
@@ -376,7 +425,7 @@
             },
             "properties": {
                 "line": 12,
-                "name": "3",
+                "name": "Bruges (zone de fret - ligne 3)",
                 "status": "under-study",
                 "type": "bidirectionnelle",
                 "link": "/reve-12#les-tronçons-douest-en-est",
