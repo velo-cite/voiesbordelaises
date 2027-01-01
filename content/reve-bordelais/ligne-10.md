@@ -36,6 +36,13 @@ Les études sont en cours sur le reste de l'avenue.
 ::banner{type="wip"}
 Les travaux sont en cours.
 ::
+::content-image
+---
+imageUrl: /reve/10/reve-10-boulevard-pompidou.jpg
+caption: ReVE 10 - nouvelle piste cyclable du boulevard Pompidou, pendant les travaux (décembre 2026)
+credit: Vélo-Cité
+---
+::
 Des pistes bilatérales d'environ 2m de large sont en cours de réalisation, dans le cadre du Bus Express Pellegrin Malartic.  
 Entre les rues Laroque et Berruer, le stationnement est maintenu et aucune piste séparée n'est réalisée.
 
