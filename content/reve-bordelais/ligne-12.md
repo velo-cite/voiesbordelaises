@@ -17,8 +17,9 @@ Cette ligne de ReVE devrait être étudiée en 2025.
 ## Les tronçons (d'Ouest en Est)
 
 ### De Saint Médard à Bordeaux
-Les études sont en cours pour améliorer la piste de Lacanau et la piste qui longe la rocade.
-L'existant étant de qualité, les études et travaux se concentreront sur des points clés, notamment sur les intersections et les priorités.
+Les études sont en cours pour améliorer la piste de Lacanau, entre Saint-Médard et Bruges. Elles se concentrent sur des points clés, notamment les intersections et les priorités.
+
+Le long de la rocade, la piste existante, réalisée dans les années 80, est de qualité et sera conservée en l'état.
 
 ::content-image
 ---

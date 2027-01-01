@@ -426,7 +426,8 @@
             "properties": {
                 "line": 12,
                 "name": "Bruges (zone de fret - ligne 3)",
-                "status": "under-study",
+                "status": "done",
+                "doneAt": "01/01/1980",
                 "type": "bidirectionnelle",
                 "link": "/reve-12#les-tronçons-douest-en-est",
                 "quality": "satisfactory"
@@ -769,8 +770,9 @@
             },
             "properties": {
                 "line": 12,
-                "name": "7",
-                "status": "under-study",
+                "name": "Rocade (ligne 3 - pont d'Aquitaine)",
+                "status": "done",
+                "doneAt": "01/01/1980",
                 "type": "bidirectionnelle",
                 "link": "/reve-12#les-tronçons-douest-en-est",
                 "quality": "satisfactory"
