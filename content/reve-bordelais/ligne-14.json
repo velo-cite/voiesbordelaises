@@ -1128,6 +1128,26 @@
                     [
                         -0.591953,
                         44.793771
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue de Compostelle et avenue de la Marne",
+                "status": "planned",
+                "type": "inconnu",
+                "link": "/reve-14#rue-de-compostelle-et-avenue-de-la-marne",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.591953,
+                        44.793771
                     ],
                     [
                         -0.589489,
@@ -1152,6 +1172,26 @@
                     [
                         -0.584273,
                         44.793244
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 14,
+                "name": "Rue Paul Verlaine",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-14#rue-paul-verlaine",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.584273,
+                        44.793244
                     ],
                     [
                         -0.581691,
@@ -1169,10 +1209,10 @@
             },
             "properties": {
                 "line": 14,
-                "name": "Talence",
+                "name": "Rue Racine, rue de Montherlant et rue de Pacaris",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#rue-racine-rue-de-montherlant-et-rue-de-pacaris",
                 "quality": "satisfactory"
             }
         },

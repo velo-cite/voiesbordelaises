@@ -110,6 +110,18 @@ caption: Reve 14 - Allée de Cervantes
 L'allée a été livrée en novembre 2025.  
 C'est une large piste cyclable bidirectionnelle.
 
+#### Rue de Compostelle et avenue de la Marne
+La rue de Compostelle dispose surtout de bandes cyclables. Une piste cyclable existe déjà sur une grande partie de l'avenue de la Marne.
+
+#### Rue Paul Verlaine
+::banner{type="info"}
+Un projet d'aménagement est à l'étude pour une partie de la rue.
+::
+
+#### Rue Racine, rue de Montherlant et rue de Pacaris
+Une piste cyclable existe déjà sur ce parcours.  
+Elle n'a pas encore été reprise dans le cadre du ReVE.
+
 ### Villenave D'Ornon
 #### Chemin des Orphelins
 ::banner{type="info"}
