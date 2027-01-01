@@ -7,9 +7,9 @@
         <div class="space-y-5 sm:mx-auto sm:max-w-xl sm:space-y-4 lg:max-w-5xl text-center">
           <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Où en est le projet ?</h2>
           <p class="text-xl text-gray-500">
-            Après une phase d'étude et de concertation en 2022, 2023 et 2024, le projet entre en phase de
-            réalisation.<br />
-            Les travaux se multiplient depuis 2024.
+            Après une phase d'étude et de concertation entre 2022 et 2024, le projet est entré en phase de réalisation :
+            les travaux se multiplient depuis 2024.<br />
+            Mais des coupes budgétaires successives ont ralenti certains aménagements et en ont fait annuler d'autres.
           </p>
         </div>
       </div>
