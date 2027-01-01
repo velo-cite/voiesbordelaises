@@ -1,2 +1,13 @@
+node_modules
+.output
+.nuxt
+dist
+.git
+.gitignore
+.env*
+!.env.local
+.vscode
+.idea
 Dockerfile
-.github/
+docker-compose.yml
+.dockerignore

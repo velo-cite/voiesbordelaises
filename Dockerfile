@@ -1,27 +1,19 @@
-###############
-# Build stage #
-###############
+FROM node:26-slim AS builder
 
-FROM node:20.6.1-alpine3.18 AS build
+WORKDIR /app
 
-# Set working directory
-WORKDIR /voiesbordelaises
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+RUN npm -g i corepack && corepack enable
+RUN pnpm install --frozen-lockfile
 
-# Install dependencies
-ADD package.json .
-ADD package-lock.json .
-RUN npm install
+COPY . .
+RUN pnpm run generate
 
-# Add source code
-ADD . .
+FROM nginx:alpine
 
-# Build the pages
-RUN npm run generate
+COPY --from=builder /app/.output/public /usr/share/nginx/html
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-####################
-# Web server stage #
-####################
+EXPOSE 80 3002
 
-FROM nginx:1.27.3-alpine
-
-COPY --from=build /voiesbordelaises/dist /usr/share/nginx/html
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,54 +1,31 @@
-import { dirname, resolve } from 'path';
-import { fileURLToPath } from 'url';
-import fs from 'fs';
 import { SitemapStream, streamToPromise } from 'sitemap';
-import { serverQueryContent } from '#content/server';
-import config from '~/config.json';
+import config from '~~/config.json';
 
 const BASE_URL = 'https://reve.velo-cite.org';
 
-export default defineEventHandler(async event => {
+export default defineEventHandler(async (event) => {
   const sitemap = new SitemapStream({ hostname: BASE_URL });
-  const docs = await serverQueryContent(event).find();
 
-  const docsExceptVoiesLyonnaises = docs.filter(doc => doc._dir !== 'reve-bordelais' && doc._dir !== 'voies-cyclables');
-  for (const doc of docsExceptVoiesLyonnaises) {
-    sitemap.write({ url: doc._path, changefreq: 'monthly' });
+  const voies = await queryCollection(event, 'voiesCyclablesPage').order('line', 'ASC').all();
+  for (const voie of voies) {
+    sitemap.write({ url: `/${config.slug}-${voie.line}`, changefreq: 'monthly' });
   }
 
-  const docsOnlyVoiesLyonnaises = docs.filter(doc => doc._dir === 'reve-bordelais' && doc._type === 'markdown');
-  for (const doc of docsOnlyVoiesLyonnaises) {
-    sitemap.write({ url: `/${config.slug}-${doc.line}`, changefreq: 'monthly' });
-  }
-
-  const staticEndpoints = getStaticEndpoints();
-  for (const staticEndpoint of staticEndpoints) {
-    sitemap.write({ url: staticEndpoint, changefreq: 'monthly' });
+  const staticPages = [
+    '/',
+    '/carte-interactive',
+    '/chronologie',
+    '/evolution',
+    '/historique',
+    '/mentions-legales',
+    '/plan-officiel',
+    '/tableau-de-bord',
+  ];
+  for (const url of staticPages) {
+    sitemap.write({ url, changefreq: 'monthly' });
   }
 
   sitemap.end();
+  setResponseHeader(event, 'content-type', 'application/xml');
   return streamToPromise(sitemap);
 });
-
-function getStaticEndpoints(): string[] {
-  const __dirname = dirname(fileURLToPath(import.meta.url));
-  const files = getFiles(`${__dirname}/../../pages`);
-  return files
-    .filter(file => !file.includes('slug')) // exclude dynamic content
-    .map(file => file.split('pages')[1])
-    .map(file => {
-      return file.endsWith('index.vue') ? file.split('/index.vue')[0] : file.split('.vue')[0];
-    });
-}
-
-/**
- * recursively get all files from /pages folder
- */
-function getFiles(dir: string): string[] {
-  const dirents = fs.readdirSync(dir, { withFileTypes: true });
-  const files = dirents.map(dirent => {
-    const res = resolve(dir, dirent.name);
-    return dirent.isDirectory() ? getFiles(res) : res;
-  });
-  return files.flat();
-}

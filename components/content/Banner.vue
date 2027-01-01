@@ -4,7 +4,7 @@
       <div class="flex-shrink-0">
         <Icon :name="banners[type].icon" class="h-6 w-6" :class="banners[type].color.logo" aria-hidden="true" />
       </div>
-      <div class="ml-4 text-base text-justify" :class="banners[type].color.text">
+      <div class="ml-4 text-base text-justify [&_a]:font-semibold [&_a]:underline" :class="banners[type].color.text">
         <slot />
       </div>
     </div>
@@ -12,9 +12,9 @@
 </template>
 
 <script setup lang="ts">
-type Type = 'modified' | 'postponed' | 'unsecured' | 'wip' | 'info';
+type Type = 'modified' | 'postponed' | 'rollback' | 'unsecured' | 'wip' | 'info';
 const { type } = defineProps<{
-  type: Type
+  type: Type;
 }>();
 
 type Banner = {
@@ -25,9 +25,9 @@ type Banner = {
       banner: string;
       logo: string;
       text: string;
-    }
-  }
-}
+    };
+  };
+};
 const banners: Banner = {
   modified: {
     title: 'Modification après concertation',
@@ -35,8 +35,8 @@ const banners: Banner = {
     color: {
       banner: 'border-[#79C2BE] bg-[#F0FDFA]',
       logo: 'text-[#79C2BE]',
-      text: 'text-[#0F766E]'
-    }
+      text: 'text-[#0F766E]',
+    },
   },
   postponed: {
     title: 'Reporté',
@@ -44,8 +44,17 @@ const banners: Banner = {
     color: {
       banner: 'border-[#DB3E79] bg-[#FDF2F8]',
       logo: 'text-[#DB3E79]',
-      text: 'text-[#BE185D]'
-    }
+      text: 'text-[#BE185D]',
+    },
+  },
+  rollback: {
+    title: 'Retour en arrière',
+    icon: 'mdi:undo-variant',
+    color: {
+      banner: 'border-[#DC2626] bg-[#FEF2F2]',
+      logo: 'text-[#DC2626]',
+      text: 'text-[#B91C1C]',
+    },
   },
   unsecured: {
     title: 'Non sécurisé',
@@ -53,8 +62,8 @@ const banners: Banner = {
     color: {
       banner: 'border-[#23356B] bg-[#EEEDF6]',
       logo: 'text-[#23356B]',
-      text: 'text-[#4B4475]'
-    }
+      text: 'text-[#4B4475]',
+    },
   },
   wip: {
     title: 'Travaux en cours',
@@ -62,8 +71,8 @@ const banners: Banner = {
     color: {
       banner: 'border-[#F99D1C] bg-[#FFF7EC]',
       logo: 'text-[#F99D1C]',
-      text: 'text-[#A27233]'
-    }
+      text: 'text-[#A27233]',
+    },
   },
   info: {
     title: 'Informations',
@@ -71,8 +80,8 @@ const banners: Banner = {
     color: {
       banner: 'border-[#C5C4C4] bg-[#F9FAFB]',
       logo: 'text-[#C5C4C4]',
-      text: 'text-[#646464]'
-    }
-  }
+      text: 'text-[#646464]',
+    },
+  },
 };
 </script>

@@ -1,6 +1,7 @@
 # Observatoire
 
 ## Qu'est-ce que l'observatoire ?
+
 Il s'agit d'une plateforme web permettant la visualisation d'un projet de réseau cyclable structurant.
 
 Ce projet est un fork et adapatation de la plateforme [Cyclopolis](https://github.com/benoitdemaegdt/voieslyonnaises) et a pour objectif principal de suivre le développement du projet du "ReVE" de Bordeaux Métropole.
@@ -8,6 +9,7 @@ Le projet initial est entièrement développée par des bénévoles de l'associa
 Ce dépot sera principalement mis à jour par des bénévoles de l'association "Vélo-Cité Bordeaux Métropole"
 
 On y retrouve en particulier :
+
 - une carte intéractive permettant de visualiser les tracés des voies cyclables.
 - une page détaillée sur chacune des voies cyclables.
 
@@ -22,6 +24,7 @@ Oui !
 Vous êtes une association, ou un particulier ? Il y a un projet de réseau cyclable structurant dans votre ville et vous souhaitez suivre son développement ? Vous pouvez tout à fait réutiliser l'un des deux pour votre projet.
 
 Cyclopolis et l'observatoire :
+
 - sont open source, le code est entièrement disponible sur Github.
 - ont une licence ouverte, vous avez donc le droit de réutiliser le code pour votre projet.
 - sont gratuits a opérer (pas de base de données, pas de serveur dédié, pas de coût de maintenance).
@@ -32,16 +35,16 @@ le `status` de chaque tronçon peut prendre les valeurs définies [ici](types/in
 
 le `type` de chaque tronçon peut prendre les valeurs définies [ici](types/index.ts#L1)
 
-
 ## Quelques détails techniques
-Look at the [nuxt 3 documentation](https://v3.nuxtjs.org) to learn more.
+
+Look at the [nuxt 4 documentation](https://nuxt.com/docs/4.x/getting-started/introduction) to learn more.
 
 ## Setup
 
 Make sure to install the dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 ## Development Server
@@ -49,7 +52,7 @@ npm install
 Start the development server on http://localhost:3000
 
 ```bash
-npm run dev
+pnpm dev
 ```
 
 ## Production
@@ -57,13 +60,13 @@ npm run dev
 Build the application for production:
 
 ```bash
-npm run generate
+pnpm generate
 ```
 
 Locally preview production build:
 
 ```bash
-npm run preview
+pnpm preview
 ```
 
 Checkout the [deployment documentation](https://v3.nuxtjs.org/guide/deploy/presets) for more information.

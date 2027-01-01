@@ -1,12 +1,14 @@
 import config from './config.json';
 
 const TITLE = `Observatoire - Suivi des ${config.revName.plural} par ${config.assoName}`;
-const DESCRIPTION =
-  `Plateforme citoyenne et associative, par ${config.assoName}. État d'avancement, cartes interactives des itinéraires, détails, travaux : suivez le développement du réseau cyclable sécurisé bordelais`;
-const BASE_URL = 'https://cyclopolis.fr';
-const COVER_IMAGE_URL = 'https://velo-cite.org/wp-content/uploads/2023/10/cropped-VELO-CITE-2023_couleur-horizontal-1.png';
+const DESCRIPTION = `Plateforme citoyenne et associative, par ${config.assoName}. État d'avancement, cartes interactives des itinéraires, détails, travaux : suivez le développement du réseau cyclable sécurisé bordelais`;
+const BASE_URL = 'https://reve.velo-cite.org';
+const COVER_IMAGE_URL =
+  'https://velo-cite.org/wp-content/uploads/2023/10/cropped-VELO-CITE-2023_couleur-horizontal-1.png';
 
 export default defineNuxtConfig({
+  srcDir: '.',
+  css: ['~/assets/main.css'],
   app: {
     head: {
       htmlAttrs: { lang: 'fr' },
@@ -21,7 +23,7 @@ export default defineNuxtConfig({
         {
           hid: 'og:description',
           property: 'og:description',
-          content: DESCRIPTION
+          content: DESCRIPTION,
         },
         { hid: 'og:image', property: 'og:image', content: COVER_IMAGE_URL },
         { property: 'og:image:width', content: '640' },
@@ -33,54 +35,69 @@ export default defineNuxtConfig({
         {
           hid: 'twitter:description',
           name: 'twitter:description',
-          content: DESCRIPTION
+          content: DESCRIPTION,
         },
-        { hid: 'twitter:image', name: 'twitter:image', content: COVER_IMAGE_URL }
+        { hid: 'twitter:image', name: 'twitter:image', content: COVER_IMAGE_URL },
       ],
-      script: [
-        {
-          src: 'https://beamanalytics.b-cdn.net/beam.min.js',
-          'data-token': process.env.BEAM_ANALYTICS_TOKEN,
-          async: true
-        }
-      ]
-    }
+    },
   },
 
   runtimeConfig: {
     public: {
-      maptilerKey: process.env.MAPTILER_KEY
-    }
+      maptilerKey: process.env.MAPTILER_KEY,
+      counterStatsApiUrl: 'https://carte.lavilleavelo.org',
+    },
   },
 
-  modules: ['@nuxtjs/tailwindcss', '@nuxt/content', '@nuxt/icon'],
+  modules: ['@nuxtjs/tailwindcss', '@nuxt/content', '@nuxt/icon', '@nuxt/eslint'],
 
   content: {
     markdown: {
-      tags: { h1: 'h1', h5: 'h5', h6: 'h6' }
-    }
+      tags: { h1: 'h1', h5: 'h5', h6: 'h6' },
+    },
   },
 
   icon: {
     customCollections: [
       {
         prefix: 'cyclopolis',
-        dir: './assets/icons'
-      }
-    ]
+        dir: './assets/icons',
+      },
+    ],
   },
 
   tailwindcss: { viewer: false },
 
   nitro: {
     prerender: {
-      routes: ['/sitemap.xml']
-    }
+      routes: ['/sitemap.xml', '/data/map-counters.json'],
+      ignore: ['/carte-interactive?'],
+    },
   },
 
   build: {
-    transpile: ['@headlessui/vue']
+    transpile: ['@headlessui/vue'],
   },
 
-  compatibilityDate: '2024-08-11'
+  ignore: ['**/worktrees/**'],
+
+  vite: {
+    optimizeDeps: {
+      include: ['highcharts-vue', '@vueuse/core'],
+      exclude: ['@panoramax/web-viewer'],
+    },
+    server: {
+      watch: {
+        ignored: ['**/worktrees/**'],
+      },
+    },
+  },
+
+  vue: {
+    compilerOptions: {
+      isCustomElement: (tag) => tag.includes('pnx-'),
+    },
+  },
+
+  compatibilityDate: '2024-08-11',
 });

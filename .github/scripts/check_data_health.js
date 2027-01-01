@@ -9,7 +9,7 @@ const config = require('../../config.json');
 })();
 
 function checkJsonFilesAreValid(directory = 'content') {
-  fs.readdirSync(directory).forEach(file => {
+  fs.readdirSync(directory).forEach((file) => {
     const filePath = path.join(directory, file);
 
     if (fs.statSync(filePath).isDirectory()) {
@@ -18,7 +18,7 @@ function checkJsonFilesAreValid(directory = 'content') {
       try {
         JSON.parse(fs.readFileSync(filePath));
       } catch (error) {
-        console.error(`Invalid JSON file: ${filePath}`);
+        console.error(`Invalid JSON file: ${filePath}`, error);
         process.exit(1);
       }
     }
@@ -29,12 +29,20 @@ function getAllLinks() {
   const links = [];
   const titleRegex = /^(#+)\s+(.*)/gm;
 
-  fs.readdirSync('content/reve-bordelais').forEach(file => {
+  fs.readdirSync('content/reve-bordelais').forEach((file) => {
     if (file.endsWith('.md')) {
       const voieLyonnaiseNumber = file.match(/\d+/g);
 
       const filePath = path.join('content/reve-bordelais', file);
       const markdownContent = fs.readFileSync(filePath, 'utf8');
+
+      // extract html headings with id="..."
+      const htmlTitleRegex = /<h[1-6]\s+id="([^"]+)"[^>]*>(.*?)<\/h[1-6]>/gm;
+      let htmlMatch;
+      while ((htmlMatch = htmlTitleRegex.exec(markdownContent)) !== null) {
+        const link = htmlMatch[1];
+        links.push(`/${config.slug}-${voieLyonnaiseNumber}#${link}`);
+      }
 
       let match;
       while ((match = titleRegex.exec(markdownContent)) !== null) {
@@ -62,7 +70,7 @@ function getAllLinks() {
 
 function checkGeoJsonDataHealth({ links }) {
   const allLineStrings = [];
-  fs.readdirSync('content/reve-bordelais').forEach(file => {
+  fs.readdirSync('content/reve-bordelais').forEach((file) => {
     if (file.endsWith('.json')) {
       const filePath = path.join('content/reve-bordelais', file);
       const content = fs.readFileSync(filePath, 'utf8');
@@ -77,14 +85,25 @@ function checkGeoJsonDataHealth({ links }) {
               const properties = feature.properties || {};
               const requiredKeys = ['line', 'name', 'status', 'quality'];
               for (const key of requiredKeys) {
-                if (!properties.hasOwnProperty(key)) {
+                if (!Object.hasOwn(properties, key)) {
                   console.error(`Missing key '${key}' in LineString properties of file: ${filePath}`);
                   process.exit(1);
                 }
               }
 
               // 3.1 - check if status is valid
-              const validStatus = ['done', 'wip', 'planned', 'tested', 'postponed', 'unknown', 'variante', 'variante-postponed', 'under-study', 'canceled'];
+              const validStatus = [
+                'done',
+                'wip',
+                'planned',
+                'tested',
+                'postponed',
+                'unknown',
+                'variante',
+                'variante-postponed',
+                'under-study',
+                'canceled',
+              ];
               if (!validStatus.includes(properties.status)) {
                 console.error(`Invalid status '${properties.status}' in LineString properties of file: ${filePath}`);
                 process.exit(1);
@@ -99,7 +118,7 @@ function checkGeoJsonDataHealth({ links }) {
 
               if (properties.status === 'done') {
                 // 4.1 - Check if all done section have a doneAt property
-                if (!properties.hasOwnProperty('doneAt')) {
+                if (!Object.hasOwn(properties, 'doneAt')) {
                   console.error(`Missing key 'doneAt' in VL ${properties.line}, tronçon: ${properties.name}`);
                   process.exit(1);
                 }
@@ -108,7 +127,7 @@ function checkGeoJsonDataHealth({ links }) {
                 const dateRegex = /^\d{2}\/\d{2}\/\d{4}$/;
                 if (!dateRegex.test(properties.doneAt)) {
                   console.error(
-                    `Invalid doneAt format '${properties.doneAt}' in VL ${properties.line}, tronçon: ${properties.name}`
+                    `Invalid doneAt format '${properties.doneAt}' in VL ${properties.line}, tronçon: ${properties.name}`,
                   );
                   process.exit(1);
                 }
@@ -125,7 +144,7 @@ function checkGeoJsonDataHealth({ links }) {
                 'bandes-cyclables',
                 'zone-de-rencontre',
                 'inconnu',
-                'aucun'
+                'aucun',
               ];
               if (!validTypes.includes(properties.type)) {
                 console.error(`Invalid type '${properties.type}' in LineString properties of file: ${filePath}`);
@@ -139,7 +158,6 @@ function checkGeoJsonDataHealth({ links }) {
               }
               if (!links.includes(properties.link)) {
                 console.error(`Invalid link '${properties.link}' in LineString properties of file: ${filePath}`);
-                console.table(links);
                 process.exit(1);
               }
             } else if (feature.geometry.type === 'Point') {
@@ -149,7 +167,7 @@ function checkGeoJsonDataHealth({ links }) {
                 // danger icons added to the map at high zoom level
                 const requiredKeys = ['type', 'name'];
                 for (const key of requiredKeys) {
-                  if (!properties.hasOwnProperty(key)) {
+                  if (!Object.hasOwn(properties, key)) {
                     console.error(`Missing key '${key}' in danger properties of file: ${filePath}`);
                     process.exit(1);
                   }
@@ -158,7 +176,7 @@ function checkGeoJsonDataHealth({ links }) {
                 // perspective images added to the map at high zoom level
                 const requiredKeys = ['type', 'line', 'name', 'imgUrl'];
                 for (const key of requiredKeys) {
-                  if (!properties.hasOwnProperty(key)) {
+                  if (!Object.hasOwn(properties, key)) {
                     console.error(`Missing key '${key}' in perspective properties of file: ${filePath}`);
                     process.exit(1);
                   }
@@ -171,7 +189,7 @@ function checkGeoJsonDataHealth({ links }) {
           }
         }
       } catch (error) {
-        console.error(`Error parsing GeoJSON file: ${filePath}`);
+        console.error(`Error parsing GeoJSON file: ${filePath}`, error);
         process.exit(1);
       }
     }
@@ -185,7 +203,6 @@ function checkGeoJsonDataHealth({ links }) {
   }, {});
   for (const id in idsCount) {
     if (idsCount[id] < 2) {
-      console.trace(idsCount);
       console.error(`Missing LineString with id '${id}'`);
       process.exit(1);
     }

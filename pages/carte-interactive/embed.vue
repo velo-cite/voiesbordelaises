@@ -4,33 +4,40 @@
   </ClientOnly>
 </template>
 
-<script setup>
+<script setup lang="ts">
+import type { Collections } from '@nuxt/content';
+import { useVoiesCyclablesGeojson } from '~/composables/useVoiesCyclables';
+import { MAP_PRECONNECT_LINKS } from '~/helpers/map-utils';
+
 const { getRevName } = useConfig();
 
 // https://github.com/nuxt/framework/issues/3587
 definePageMeta({
   pageTransition: false,
-  layout: 'embed'
+  layout: 'embed',
 });
 
-const { data: voies } = await useAsyncData(() => {
-  return queryContent('reve').where({ _type: 'json' }).find();
-});
+const { geojsons } = await useVoiesCyclablesGeojson();
 
-const features = voies.value.map(voie => voie.features).flat();
+const features: Ref<Collections['voiesCyclablesGeojson']['features']> = computed(() => {
+  if (!geojsons.value) return [];
+  return geojsons.value.flatMap((geojson) => geojson.features);
+});
 
 const description = 'Découvrez le plan officiel du ReVE Bordelais, le futur réseau vélo bordelais de 275km.';
-const COVER_IMAGE_URL = 'https://velo-cite.org/wp-content/uploads/2023/10/cropped-VELO-CITE-2023_couleur-horizontal-1.png';
+const COVER_IMAGE_URL =
+  'https://velo-cite.org/wp-content/uploads/2023/10/cropped-VELO-CITE-2023_couleur-horizontal-1.png';
 useHead({
   title: `Carte à jour des ${getRevName()}`,
+  link: MAP_PRECONNECT_LINKS,
   meta: [
     // description
-    { hid: 'description', name: 'description', content: description },
-    { hid: 'og:description', property: 'og:description', content: description },
-    { hid: 'twitter:description', name: 'twitter:description', content: description },
+    { key: 'description', name: 'description', content: description },
+    { key: 'og:description', property: 'og:description', content: description },
+    { key: 'twitter:description', name: 'twitter:description', content: description },
     // cover image
-    { hid: 'og:image', property: 'og:image', content: COVER_IMAGE_URL },
-    { hid: 'twitter:image', name: 'twitter:image', content: COVER_IMAGE_URL }
-  ]
+    { key: 'og:image', property: 'og:image', content: COVER_IMAGE_URL },
+    { key: 'twitter:image', name: 'twitter:image', content: COVER_IMAGE_URL },
+  ],
 });
 </script>
