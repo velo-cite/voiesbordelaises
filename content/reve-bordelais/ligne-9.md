@@ -25,6 +25,7 @@ caption: Reve 9 - Petit Gazinet
 ---
 ::
 Entre Chemin de Lesticaire et la rue de la Poudrière (3km), une voie verte a été réalisée.  
+Sa largeur est de 2,50m.  
 Le carrefour entre l'avenue de Lattre de Tassigny et la rue de la Poudrière fait l'objet de travaux pour sécuriser les traversées des cyclistes et des piéton·nes.  
 La réalisation est sans bordure au niveau des traversées pour un meilleur confort des usagers.
 
