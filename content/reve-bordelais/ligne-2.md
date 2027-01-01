@@ -90,6 +90,13 @@ Avec l'ouverture de l'allée Darwin, il n'est plus isolé : la signalétique ReV
 Ce tronçon sera labellisé en l'état, en utilisant la piste bidirectionnelle existante.
 
 #### Avenue de Beutre
+::content-image
+---
+imageUrl: /reve/2/reve-2-avenue-de-beutre.jpg
+caption: ReVE 2 - piste bidirectionnelle de l'avenue de Beutre, pendant les travaux (décembre 2025)
+credit: Vélo-Cité
+---
+::
 L'avenue de Beutre pourrait être labellisée en l'état, en utilisant les bandes existantes.
 
 #### Carrefour Alouette
