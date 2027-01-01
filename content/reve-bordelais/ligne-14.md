@@ -136,8 +136,8 @@ Particularité :
 - Proximité des centres de traitement des déchets et de traitement des eaux du Clos de Hilde.  
 
 ### Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »
-À l’étude, longueur : 1km environ sur la rue Louis Blériot.
+Ce tronçon de 1km environ, sur la rue Louis Blériot, est terminé depuis décembre 2025.
 Tronçon en commun avec la :line-link{line=4}.
-Il est envisagé la reprise et l’amélioration de la piste bidirectionnelle existante (largeur en dessous du standard ReVE).  
+La piste bidirectionnelle existante a été reprise et améliorée.  
 Particularité du tronçon : longe le Lac de Bègles, sa plage, l'aire de pique-nique, la plaine des sports, et traverse de la rocade.
 Sur le giratoire « Louis Delgrès » la piste cyclable est déjà prioritaire.
