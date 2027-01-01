@@ -209,7 +209,7 @@ Le tracé du ReVE n'y est pas encore arrêté. Vélo-Cité regrette que le proje
 #### Avenue René Cassagne
 L'avenue dispose de bandes cyclables sur presque toute sa longueur.
 
-### Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »
+### Tronçon entre le rond-point du clos de Hilde et le giratoire Louis Delgrès
 Ce tronçon de 1km environ, sur la rue Louis Blériot, est terminé depuis décembre 2025.
 Tronçon en commun avec la :line-link{line=4}.
 La piste bidirectionnelle existante a été reprise et améliorée.  

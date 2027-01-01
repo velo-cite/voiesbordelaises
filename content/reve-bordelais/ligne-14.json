@@ -41,7 +41,7 @@
                 "name": "Tronçon entre le rond-point du clos de Hilde et le giratoire « Louis Delgrès »",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-14#tronçon-entre-le-rond-point-du-clos-de-hilde-et-le-giratoire-louis-delgrès",
                 "quality": "satisfactory",
                 "doneAt": "01/12/2025",
                 "id": "reve-4-14-commun"
@@ -211,7 +211,7 @@
                 "name": "Pont d'Aquitaine",
                 "status": "done",
                 "type": "bilaterale",
-                "link": "/reve-14#les-tronçons",
+                "link": "/reve-12#pont-daquitaine",
                 "quality": "satisfactory",
                 "id": "reve-12-14-commun",
                 "doneAt": "06/05/1967"
