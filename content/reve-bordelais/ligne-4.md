@@ -128,10 +128,24 @@ Particularité de ce tronçon : il est la continuité du centre commercial Carre
 Point de vigilance : la piste cyclable croisera 11 sorties de voitures sur ce tronçon, potentiellement zones de conflits.
 
 #### Avenue Simone Veil
+::content-image
+---
+imageUrl: /reve/4/reve-4-avenue-simone-veil.jpg
+caption: ReVE 4 - la piste de l'avenue Simone Veil, au centre de la chaussée (été 2026)
+credit: Vélo-Cité
+---
+::
 L'avenue Simone Veil a été aménagée dans le cadre du nouveau quartier de Villenave d'Ornon.
 Le ReVE emprunte cet axe, bien indiqué, pour contourner l'avenue du 7ᵉ art, actuellement en travaux pour plusieurs années.
 
 #### Avenue Mirieux de Labarre
+::content-image
+---
+imageUrl: /reve/4/reve-4-avenue-mirieu-de-labarre.jpg
+caption: ReVE 4 - la piste bidirectionnelle de l'avenue Mirieu de Labarre (été 2026)
+credit: Vélo-Cité
+---
+::
 La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieux de Labarre.  
 Elle a une largeur variable de 2,5 mètres à 3 mètres.
 Le ReVE rejoint cette avenue par l'avenue Simone Veil, pour éviter les travaux de l'avenue du 7ᵉ art et les dangereux giratoires.
@@ -139,6 +153,13 @@ Le ReVE rejoint cette avenue par l'avenue Simone Veil, pour éviter les travaux 
 Particularité de ce tronçon : à partir du giratoire de l’entrée du Golf, on peut bifurquer vers le bourg ou le centre de Villenave (quartier pont de la Maye et mairie).
 
 #### Avenue Mirieux de Labarre (Fin du ReVE n°4)
+::content-image
+---
+imageUrl: /reve/4/reve-4-fin-de-ligne-courrejean.jpg
+caption: ReVE 4 - la voie verte et le totem de la ligne, vers Courréjean (été 2026)
+credit: Vélo-Cité
+---
+::
 Les aménagements cyclables du ReVE de l'avenue Mirieu de Labarre, commencent au giratoire en entrée du golf et se terminent au niveau de
 la place de Courréjean (extrémité sud de cette :line-link{line=4}).
 La voie verte actuelle de 3 mètres de large a été conservée avec son statut (une en voie verte partagée entre piéton·nes et cyclistes). 
