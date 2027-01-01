@@ -111,9 +111,17 @@ En attente d'informations.
 Des pistes bilatérales sont en cours de construction.
 
 #### Passerelle au-dessus de l'A63
+::content-image
+---
+imageUrl: /reve/2/reve-2-passerelle-a63.jpg
+caption: ReVE 2 - la passerelle au-dessus de l'A63
+credit: Bordeaux Métropole - Charlotte Barbier
+---
+::
 Cette passerelle a été achevée à l'été 2024.  
 Elle permet de relier Pessac Bersol à Gradignan.  
-Une voie verte a été réalisée entre la passerelle et l’avenue de la Grande Lande, elle contourne le Leroy Merlin.
+Une voie verte a été réalisée entre la passerelle et l’avenue de la Grande Lande, elle contourne le Leroy Merlin.  
+[En savoir plus sur la passerelle (Bordeaux Métropole)](https://sedeplacer.bordeaux-metropole.fr/actualites/a-pied-a-velo-traversez-la63)
 
 
 ### Gradignan 
