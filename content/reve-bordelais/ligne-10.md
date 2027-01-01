@@ -23,7 +23,14 @@ Les études sont en cours.
 Les études sont en cours sur ce tronçon commun avec la :line-link{line=2}.
 
 ### Avenue François Mitterrand
-Les études sont en cours.
+::banner{type="wip"}
+Les travaux sont en cours entre l'avenue Bon Air et l'avenue Pierre Mendès-France.
+::
+Entre l'avenue Bon Air et l'avenue Pierre Mendès-France, la voie verte est rétrécie par endroits, autour des pins.
+
+Entre l'avenue Pierre Mendès-France et la rue de Beauséjour, l'enrobé a été refait. Une meilleure protection des bandes cyclables est à l'étude.
+
+Les études sont en cours sur le reste de l'avenue.
 
 ### Boulevard George Pompidou
 ::banner{type="wip"}

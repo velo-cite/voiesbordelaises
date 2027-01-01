@@ -231,6 +231,26 @@
                     [
                         -0.649309,
                         44.820081
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 10,
+                "name": "Avenue François Mitterrand (Boulevard Technologique - Bon Air)",
+                "status": "under-study",
+                "type": "inconnu",
+                "link": "/reve-10#avenue-françois-mitterrand",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.649309,
+                        44.820081
                     ],
                     [
                         -0.645576,
@@ -239,6 +259,30 @@
                     [
                         -0.643044,
                         44.823643
+                    ],
+                    [
+                        -0.6369,
+                        44.824099
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 10,
+                "name": "Avenue François Mitterrand (Bon Air - Mendès-France)",
+                "status": "wip",
+                "type": "voie-verte",
+                "link": "/reve-10#avenue-françois-mitterrand",
+                "quality": "satisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        -0.6369,
+                        44.824099
                     ],
                     [
                         -0.636477,
@@ -260,7 +304,7 @@
             },
             "properties": {
                 "line": 10,
-                "name": "Avenue François Mitterrand",
+                "name": "Avenue François Mitterrand (Mendès-France - Beauséjour)",
                 "status": "under-study",
                 "type": "inconnu",
                 "link": "/reve-10#avenue-françois-mitterrand",
