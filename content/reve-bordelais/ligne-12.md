@@ -17,6 +17,10 @@ Les études sont en cours sur une partie de cette ligne. Plusieurs tronçons son
 ## Les tronçons (d'Ouest en Est)
 
 ### De Saint Médard à Bordeaux
+À Saint-Médard-en-Jalles, le ReVE suivra la piste Bordeaux-Lacanau. Les études vont jusqu'à la limite de la commune.
+
+De Saint-Médard à Bruges, la piste est continue et croise plusieurs routes, dont la route de Lacanau, l'avenue du Taillan-Médoc et l'avenue du Médoc.
+
 Les études sont en cours pour améliorer la piste de Lacanau, entre Saint-Médard et Bruges. Elles se concentrent sur des points clés, notamment les intersections et les priorités.
 
 Le long de la rocade, la piste existante, réalisée dans les années 80, est de qualité et sera conservée en l'état.
@@ -29,6 +33,8 @@ credit: Vélo-Cité
 ---
 ::
 À Bruges, la piste qui longe la rocade a été réaménagée en octobre 2026, entre le giratoire des 4 Ponts et la zone de fret ([en savoir plus sur les travaux, Bordeaux Métropole](https://sedeplacer.bordeaux-metropole.fr/actualites/travaux-sur-piste-cyclable-bordeaux-lacanau-a-bruges)).
+
+Près du boulevard Jacques Chaban-Delmas, le tronçon commun avec la :line-link{line=3} est terminé depuis juillet 2023.
 
 ### Pont d'Aquitaine
 Les pistes unidirectionnelles du pont d'aquitaine ne seront pas élargies dans le cadre du Réseau Express Vélo.
