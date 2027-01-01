@@ -251,7 +251,7 @@
             "properties": {
                 "line": 14,
                 "name": "Connexion au pont Mitterrand (rive gauche)",
-                "status": "under-study",
+                "status": "wip",
                 "type": "voie-verte",
                 "link": "/reve-14#connexion-au-pont-mitterrand-rive-gauche",
                 "quality": "satisfactory"

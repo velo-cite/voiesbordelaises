@@ -132,7 +132,10 @@ caption: Reve 14 - Calendrier du projet
 ::
 
 ### Connexion au pont Mitterrand (rive gauche)
-Tronçon à l'étude (phase EP) longueur 600 mètres.
+::banner{type="wip"}
+Les travaux sont en cours.
+::
+Longueur : 600 mètres.  
 Reprise de l’ancienne piste cyclable, conversion en voie verte pour vélos, piéton·nes et PMR pour accéder à la piste qui traversera le pont François Mitterrand.  
 Particularité :  
 - Accès au chemin de halage du bord de Garonne.  
