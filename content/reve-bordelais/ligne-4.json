@@ -351,10 +351,10 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Avenue Mirieux de Labarre",
+                "name": "Avenue Mirieu de Labarre",
                 "status": "done",
                 "type": "bidirectionnelle",
-                "link": "/reve-4#avenue-mirieux-de-labarre",
+                "link": "/reve-4#avenue-mirieu-de-labarre",
                 "quality": "satisfactory",
                 "doneAt": "01/01/2025"
             }
@@ -408,11 +408,11 @@
             },
             "properties": {
                 "line": 4,
-                "name": "Avenue Mirieux de Labarre (Fin du ReVE n°4)",
+                "name": "Avenue Mirieu de Labarre (Fin du ReVE n°4)",
                 "status": "done",
                 "doneAt": "01/01/2025",
                 "type": "voie-verte",
-                "link": "/reve-4#avenue-mirieux-de-labarre-fin-du-reve-n°4",
+                "link": "/reve-4#avenue-mirieu-de-labarre-fin-du-reve-n°4",
                 "quality": "satisfactory"
             }
         },

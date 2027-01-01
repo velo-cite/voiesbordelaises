@@ -138,7 +138,7 @@ credit: Vélo-Cité
 L'avenue Simone Veil a été aménagée dans le cadre du nouveau quartier de Villenave d'Ornon.
 Le ReVE emprunte cet axe, bien indiqué, pour contourner l'avenue du 7ᵉ art, actuellement en travaux pour plusieurs années.
 
-#### Avenue Mirieux de Labarre
+#### Avenue Mirieu de Labarre
 ::content-image
 ---
 imageUrl: /reve/4/reve-4-avenue-mirieu-de-labarre.jpg
@@ -146,13 +146,13 @@ caption: ReVE 4 - la piste bidirectionnelle de l'avenue Mirieu de Labarre (été
 credit: Vélo-Cité
 ---
 ::
-La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieux de Labarre.  
+La piste cyclable bidirectionnelle a été reprise par endroit et améliorée sur l'avenue Mirieu de Labarre.  
 Elle a une largeur variable de 2,5 mètres à 3 mètres.
 Le ReVE rejoint cette avenue par l'avenue Simone Veil, pour éviter les travaux de l'avenue du 7ᵉ art et les dangereux giratoires.
 
 Particularité de ce tronçon : à partir du giratoire de l’entrée du Golf, on peut bifurquer vers le bourg ou le centre de Villenave (quartier pont de la Maye et mairie).
 
-#### Avenue Mirieux de Labarre (Fin du ReVE n°4)
+#### Avenue Mirieu de Labarre (Fin du ReVE n°4)
 ::content-image
 ---
 imageUrl: /reve/4/reve-4-fin-de-ligne-courrejean.jpg
