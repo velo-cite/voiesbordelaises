@@ -16,8 +16,8 @@ description: Le Taillan-Médoc - Villenave d'Ornon
 ::content-image
 ---
 imageUrl: /reve/2/avenue-de-soulac.jpg
-caption: Aperçu de la futur configuration de l'avenue de Soulac
-credit: Ville du Haillan - Facebook
+caption: ReVE 2 - voie verte de l'avenue de Soulac
+credit: Vélo-Cité
 ---
 ::
 Les travaux ont été réalisés entre 2025 et 2026. Deux voies vertes de 3 mètres de large ont été créées de chaque côté de l’avenue de Soulac.
