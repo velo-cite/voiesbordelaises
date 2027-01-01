@@ -492,7 +492,7 @@
                 "name": "Commun ligne 8 et 2",
                 "status": "done",
                 "type": "bilaterale",
-                "link": "/reve-2#les-tronçons-du-nord-au-sud",
+                "link": "/reve-2#haut-lévèque",
                 "quality": "satisfactory",
                 "id": "reve-2-8-commun-done",
                 "doneAt": "01/01/2020"
@@ -518,7 +518,7 @@
                 "name": "Commun ligne 2 et 8",
                 "status": "under-study",
                 "type": "bilaterale",
-                "link": "/reve-2#les-tronçons-du-nord-au-sud",
+                "link": "/reve-2#avenue-gustave-eiffel",
                 "quality": "satisfactory",
                 "id": "reve-2-8-commun"
             }
@@ -863,7 +863,7 @@
                 "name": "Le Taillan Médoc",
                 "status": "planned",
                 "type": "inconnu",
-                "link": "/reve-2#les-tronçons-du-nord-au-sud",
+                "link": "/reve-2#avenue-de-soulac-nord",
                 "quality": "satisfactory"
             }
         },

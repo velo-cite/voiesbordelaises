@@ -12,6 +12,10 @@ description: Le Taillan-Médoc - Villenave d'Ornon
 
 ### Le Taillan Médoc
 
+#### Avenue de Soulac nord
+Des pistes existent le long de l'avenue.  
+On ne sait pas encore si elles seront revues dans le cadre du ReVE.
+
 #### Avenue de Soulac
 ::content-image
 ---
@@ -105,7 +109,12 @@ Projet en cours d'études.
 Des pistes bidirectionnelles pourraient voir le jour au nord et à l'est du carrefour.
 
 #### Haut Lévèque
-En attente d'informations.
+Des pistes unidirectionnelles ont été réalisées en 2020 sur la partie commune avec la :line-link{line=8}.  
+On ne sait pas encore si elles seront revues dans le cadre du ReVE.
+
+#### Avenue Gustave Eiffel
+Les études sont en cours.  
+Ce tronçon est commun avec la :line-link{line=8}.
 
 #### Avenue de Broglie
 Des pistes bilatérales sont en cours de construction.
