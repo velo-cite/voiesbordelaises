@@ -48,7 +48,7 @@
                 "id": "reve-4-13-commun",
                 "status": "under-study",
                 "type": "bidirectionnelle",
-                "link": "/reve-13#les-tronçons",
+                "link": "/reve-13#boulevards",
                 "quality": "satisfactory"
             }
         },
@@ -288,7 +288,7 @@
                 "name": "Boulevard Joliot-Curie",
                 "status": "under-study",
                 "type": "bidirectionnelle",
-                "link": "/reve-13#les-tronçons",
+                "link": "/reve-13#boulevard-jolie-curie",
                 "quality": "satisfactory",
                 "doneAt": "",
                 "id": "commun-joliot-curie"
@@ -410,7 +410,7 @@
                 "name": "Boulevards",
                 "status": "under-study",
                 "type": "voie-bus-elargie",
-                "link": "/reve-13#les-tronçons",
+                "link": "/reve-13#boulevards",
                 "quality": "satisfactory"
             }
         },
