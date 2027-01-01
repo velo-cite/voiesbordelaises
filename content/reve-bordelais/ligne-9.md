@@ -12,28 +12,24 @@ trafic:
 ## Les tronçons (d'Ouest en Est)
 
 ### Pessac
+
+Fin 2026, la signalétique ReVE est en place sur 7km, entre la gare de l'Alouette et Toctoucau ([source : ville de Pessac](https://www.pessac.fr/actualites-109/reseau-velo-express-le-point-sur-les-amenagements-a-pessac-14336.html?cHash=3e9e489e61c6032c770e6b5e5a923525)).
 #### Pessac Toctoucau 
-Une voie verte existe sur Pessac Toctoucau.
-En attente d'informations supplémentaires.
+La voie verte existante est intégrée à l'itinéraire du ReVE.
 
 #### Pessac Petit Gazinet
-::banner{type=wip}
-Les travaux sont en cours. Livraison prévue en septembre 2026 pour l'avenue du Maréchal de Lattre de Tassigny, jusqu'à la rue du Blayais.
-::
 ::content-image
 ---
 imageUrl: /reve/9/reve-9-petit-gazinet.jpg
 caption: Reve 9 - Petit Gazinet
 ---
 ::
-Entre Chemin de Lesticaire et la rue de la Poudière (3km), une voie verte est en cours de construction. 
-Sa largeur devrait être de 2,50m.  
-Les travaux sont terminés sur l'avenue de Lattre de Tassigny entre Rue Einstein et Fougnet.  
+Entre Chemin de Lesticaire et la rue de la Poudrière (3km), une voie verte a été réalisée.  
+Le carrefour entre l'avenue de Lattre de Tassigny et la rue de la Poudrière fait l'objet de travaux pour sécuriser les traversées des cyclistes et des piéton·nes.  
 La réalisation est sans bordure au niveau des traversées pour un meilleur confort des usagers.
 
 #### Rue Paul-Emile Victor
-Les études sont en cours et ont été lancées dès 2023.
-Une piste bidirectionnelle devrait voir le jour.
+De nouveaux aménagements cyclables ont été réalisés rue Paul-Emile Victor.
 
 #### Chemin latéral et rue du transformateur
 ::content-image
@@ -42,7 +38,7 @@ imageUrl: /reve/9/reve-9-rue-du-transformateur.jpg
 caption: Reve 9 - Rue du transformateur
 ---
 ::
-La voie existante devrait être concervée et mise en impasse pour véhicules motorisés, sans circulation autre que celles des riverains.
+La voie existante devrait être conservée et mise en impasse pour véhicules motorisés, sans circulation autre que celles des riverains.
 
 ::content-image
 ---
