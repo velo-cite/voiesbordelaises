@@ -506,6 +506,7 @@
             "properties": {
                 "line": 13,
                 "name": "Rue Jules Guesde nord",
+                "id": "reve-13-14-guesde-nord-commun",
                 "status": "planned",
                 "type": "bidirectionnelle",
                 "link": "/reve-13#rue-jules-guesde",
@@ -534,6 +535,7 @@
             "properties": {
                 "line": 13,
                 "name": "Rue Jules Guesde",
+                "id": "reve-13-14-guesde-commun",
                 "status": "planned",
                 "type": "bidirectionnelle",
                 "link": "/reve-13#rue-jules-guesde",
